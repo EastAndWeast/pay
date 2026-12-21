@@ -34,6 +34,9 @@ window.AurellixV2 = (function () {
       nav_demo_desc: 'Live institutional checkout sandbox',
       nav_wallet: 'App Wallet',
       nav_wallet_desc: 'Multi-asset payment & RWA wallet app',
+      nav_guides: 'Corridor Guides',
+      nav_glossary: 'Payment Glossary',
+      nav_compliance: 'Compliance & Licenses',
       nav_fx: 'Global FX',
       nav_fx_pill: 'B2B Fiat',
       nav_otc: 'Global Conversion',
@@ -88,6 +91,9 @@ window.AurellixV2 = (function () {
       nav_demo_desc: '交互式收银台在线演示环境',
       nav_wallet: 'App 钱包',
       nav_wallet_desc: '多资产支付与 RWA 移动端钱包',
+      nav_guides: '走廊与指南',
+      nav_glossary: '跨境术语库',
+      nav_compliance: '合规与牌照核验',
       nav_fx: '全球收付',
       nav_fx_pill: '外贸·本币',
       nav_otc: '全球承兑',
@@ -117,10 +123,37 @@ window.AurellixV2 = (function () {
 
   let currentLang = 'en';
   let navHighlightUpdater = null;
+  let hasInitializedLang = false;
+
+  function isZhPath() {
+    return /(^|\/)zh(\/|$)/i.test(location.pathname || '');
+  }
+
+  function buildLangRedirectUrl(targetLang) {
+    const pathname = location.pathname || '/';
+    let basePath;
+    if (targetLang === 'zh') {
+      basePath = isZhPath() ? pathname : ('/zh' + (pathname.startsWith('/') ? pathname : '/' + pathname));
+    } else {
+      basePath = pathname.replace(/^\/zh(\/|$)/i, '/');
+    }
+    const cleanPath = basePath.replace(/\/{2,}/g, '/');
+    const params = new URLSearchParams(location.search);
+    params.delete('lang');
+    const qs = params.toString();
+    return cleanPath + (qs ? '?' + qs : '') + (location.hash || '');
+  }
 
   function getInitialLang() {
     const params = new URLSearchParams(location.search);
-    let lang = params.get('lang') || localStorage.getItem('pref-lang');
+    const paramLang = params.get('lang');
+    if (paramLang === 'zh' || paramLang === 'en') {
+      return paramLang;
+    }
+    if (isZhPath()) {
+      return 'zh';
+    }
+    let lang = localStorage.getItem('pref-lang');
     if (!lang) {
       const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
       lang = browserLang.startsWith('zh') ? 'zh' : 'en';
@@ -129,7 +162,18 @@ window.AurellixV2 = (function () {
   }
 
   function applyLang(lang, pageDict, metaMap, onAfterChange) {
-    currentLang = lang === 'zh' ? 'zh' : 'en';
+    const targetLang = lang === 'zh' ? 'zh' : 'en';
+    if (
+      hasInitializedLang &&
+      (location.protocol === 'http:' || location.protocol === 'https:') &&
+      (targetLang === 'zh') !== isZhPath()
+    ) {
+      localStorage.setItem('pref-lang', targetLang);
+      location.href = buildLangRedirectUrl(targetLang);
+      return targetLang;
+    }
+    hasInitializedLang = true;
+    currentLang = targetLang;
     localStorage.setItem('pref-lang', currentLang);
     document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
 
@@ -150,15 +194,26 @@ window.AurellixV2 = (function () {
       }
     });
 
-    // Preserve ?lang= on all internal .html links (including anchored links like coverage.html#channel-matrix)
+    // Preserve ?lang= only on file:// fallback or when path locale differs from active language
+    // Keep original relative path segments (e.g., ../ and guides/) intact!
+    const pathMatchesLang = (location.protocol === 'http:' || location.protocol === 'https:') && ((currentLang === 'zh') === isZhPath());
     document.querySelectorAll('a[href*=".html"]').forEach((link) => {
       try {
         const rawHref = link.getAttribute('href');
         if (!rawHref || rawHref.startsWith('http')) return;
-        const url = new URL(rawHref, location.origin + location.pathname);
-        url.searchParams.set('lang', currentLang);
-        const fileName = url.pathname.split('/').pop();
-        link.setAttribute('href', fileName + url.search + url.hash);
+        const hashIdx = rawHref.indexOf('#');
+        const hashPart = hashIdx >= 0 ? rawHref.slice(hashIdx) : '';
+        const noHash = hashIdx >= 0 ? rawHref.slice(0, hashIdx) : rawHref;
+        const qIdx = noHash.indexOf('?');
+        const pathPart = qIdx >= 0 ? noHash.slice(0, qIdx) : noHash;
+        const params = new URLSearchParams(qIdx >= 0 ? noHash.slice(qIdx + 1) : '');
+        if (pathMatchesLang) {
+          params.delete('lang');
+        } else {
+          params.set('lang', currentLang);
+        }
+        const qs = params.toString();
+        link.setAttribute('href', pathPart + (qs ? '?' + qs : '') + hashPart);
       } catch (e) {}
     });
 
@@ -180,8 +235,8 @@ window.AurellixV2 = (function () {
     // Dynamic Meta / OG / Twitter tags
     if (metaMap && metaMap[currentLang]) {
       const m = metaMap[currentLang];
-      const baseHost = (location.origin && location.origin.startsWith('http')) ? location.origin : 'https://pay.tianao1128.xyz';
-      const shareImg = (currentLang === 'zh' ? (baseHost + '/static/share_zh.png') : (baseHost + '/static/share_en.png')) + '?v=20261117c';
+      const baseHost = (location.origin && location.origin.startsWith('http')) ? location.origin : 'https://rail.aurellix.com';
+      const shareImg = (currentLang === 'zh' ? (baseHost + '/static/share_zh.png') : (baseHost + '/static/share_en.png')) + '?v=20261221';
 
       if (m.title) document.title = m.title;
       const descEl = document.querySelector('meta[name="description"]');
@@ -307,6 +362,11 @@ window.AurellixV2 = (function () {
         } else if (page === 'wallet.html') {
           group = 'resources';
           subKey = subKey || 'nav_wallet';
+        } else if (page === 'compliance.html') {
+          group = 'resources';
+          subKey = subKey || 'nav_partners';
+        } else if (page === 'glossary.html' || (location.pathname || '').toLowerCase().includes('/guides/')) {
+          group = 'resources';
         } else if (page === 'privacy.html' || page === 'terms.html') {
           group = null;
         } else {

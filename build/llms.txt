@@ -1,0 +1,54 @@
+# Aurellix Group · Aurellix Pay
+
+> Institutional B2B cross-border payment, settlement, and treasury infrastructure under Aurellix Group. Covers 22-country local Virtual Accounts (VA), 19-currency zero-fee live FX, 33+ currency local bank payouts, 29 mobile e-wallets across 11 countries, 26-fiat ⇄ USDT/USDC bi-directional conversion (TRC20/ERC20), 94-country merchant acquiring, and the Aurellix App Wallet & RWA ecosystem. Corporate KYB verification is required.
+
+- Official contact: info@aurellix.com
+- Institutional desk (Telegram): https://t.me/cs_aurellix
+- Regulated EU VASP entity: EMIDA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ (EMIDA Sp. z o.o.) — Polish Register of Virtual Currency Activities RDWW-1395, KRS 0001116042, NIP 8762511559, REGON 529159700
+- Independent KRS lookup: https://prs.ms.gov.pl
+- Updated: 2026-12-21
+
+## Official & Compliance Pages (English & Simplified Chinese)
+- Home (EN / ZH): https://rail.aurellix.com/ · https://rail.aurellix.com/zh/
+- Compliance & EU VASP Verification (EN / ZH): https://rail.aurellix.com/compliance.html · https://rail.aurellix.com/zh/compliance.html
+- Global FX — B2B Collection, FX & Payout (EN / ZH): https://rail.aurellix.com/fx.html · https://rail.aurellix.com/zh/fx.html
+- Global Conversion — 26 Fiats ⇄ USDT/USDC Settlement (EN / ZH): https://rail.aurellix.com/otc.html · https://rail.aurellix.com/zh/otc.html
+- Global Coverage Map & Channel Matrix (EN / ZH): https://rail.aurellix.com/coverage.html · https://rail.aurellix.com/zh/coverage.html
+- App Wallet — Multi-Asset Payment & RWA (EN / ZH): https://rail.aurellix.com/wallet.html · https://rail.aurellix.com/zh/wallet.html
+- B2B Payment Glossary — 16 Terms (EN / ZH): https://rail.aurellix.com/glossary.html · https://rail.aurellix.com/zh/glossary.html
+- Privacy Policy (EN / ZH): https://rail.aurellix.com/privacy.html · https://rail.aurellix.com/zh/privacy.html
+- Terms of Service (EN / ZH): https://rail.aurellix.com/terms.html · https://rail.aurellix.com/zh/terms.html
+
+## Corridor Guides & Playbooks (EN / ZH)
+- Guides Hub: https://rail.aurellix.com/guides/index.html · https://rail.aurellix.com/zh/guides/index.html
+- Brazil PIX B2B Collection & 24/7 BRL Payout Guide: https://rail.aurellix.com/guides/brazil-pix-b2b.html · https://rail.aurellix.com/zh/guides/brazil-pix-b2b.html
+- Southeast Asia Local Collection & E-Wallet Payout Guide: https://rail.aurellix.com/guides/southeast-asia-rails.html · https://rail.aurellix.com/zh/guides/southeast-asia-rails.html
+- Africa Emerging Market B2B Collection & Mobile Money Guide: https://rail.aurellix.com/guides/africa-emerging-rails.html · https://rail.aurellix.com/zh/guides/africa-emerging-rails.html
+- Latin America B2B Local Payment Rails Guide: https://rail.aurellix.com/guides/latam-local-rails.html · https://rail.aurellix.com/zh/guides/latam-local-rails.html
+- B2B Fiat ⇄ USDT/USDC Settlement & KYT Compliance Guide: https://rail.aurellix.com/guides/fiat-stablecoin-settlement.html · https://rail.aurellix.com/zh/guides/fiat-stablecoin-settlement.html
+- Local Virtual Account (VA) vs SWIFT Wire: https://rail.aurellix.com/guides/local-va-vs-swift.html · https://rail.aurellix.com/zh/guides/local-va-vs-swift.html
+
+## Key Coverage Metrics
+- Local Buyer Virtual Accounts (VA): 22 markets (zero opening/monthly fees, official bank confirmation letters).
+- Real-Time FX: 19 currencies, 7×24 interbank live rates, 60-second lock, 0 FX fee.
+- Global Payouts: 33+ local bank clearing currencies (ACH, Fedwire, SEPA Instant, FPS, SPEI, PIX, SWIFT POBO) and 29 mobile e-wallets across 11 countries.
+- Global Conversion (Fiat ⇄ Stablecoin): 26 fiats across 6 geographic regions paired with USDT and USDC (TRC20 / ERC20), T+0 settlement.
+- Dual-Channel Matrix: 35 markets comparing Global Conversion vs Global FX.
+- Global Merchant Acquiring: 94 countries/regions (APAC 26, Europe & UK 32, LatAm 17, Others 19).
+
+## Machine-Readable Datasets
+- JSON dataset: https://rail.aurellix.com/data/coverage.json
+- CSV dataset: https://rail.aurellix.com/data/coverage.csv
+- Sitemap (32 URLs): https://rail.aurellix.com/sitemap.xml
+
+## Ecosystem & Developer Portals
+- RWA Platform: https://www.aurellix.com/
+- API Documentation (ZH / EN): https://docs.rail.aurellix.com/ · https://docs.rail.aurellix.com/en/
+- Checkout Sandbox Demo: https://demo.rail.aurellix.com
+- Merchant Portal: https://merchant.rail.aurellix.com/
+- App Wallet Download (Android): https://download.aurellix.com
+
+## Languages & Crawl Notes
+- English pages are statically pre-rendered at the root path (/).
+- Simplified Chinese pages are statically pre-rendered under /zh/.
+- All coverage tables, glossary terms, corridor guides, and FAQ answers are embedded directly in static HTML.

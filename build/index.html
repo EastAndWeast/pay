@@ -12,22 +12,22 @@
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0052ff" />
     <link rel="canonical" href="https://rail.aurellix.com/" />
-    <link rel="alternate" hreflang="en" href="https://rail.aurellix.com/?lang=en" />
-    <link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/?lang=zh" />
+    <link rel="alternate" hreflang="en" href="https://rail.aurellix.com/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/" />
     <link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/" />
 
     <!-- Open Graph / Telegram / WhatsApp -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://pay.tianao1128.xyz/" />
+    <meta property="og:url" content="https://rail.aurellix.com/" />
     <meta property="og:locale" id="og-locale" content="en_US" />
     <meta property="og:locale:alternate" content="zh_CN" />
     <meta property="og:title" id="og-title"
         content="Aurellix Group · Aurellix Pay | Global Payment &amp; Settlement Platform" />
     <meta property="og:description" id="og-desc"
         content="One-stop global collection, payout, FX, stablecoin conversion, merchant acquiring &amp; RWA ecosystem across 150+ markets." />
-    <meta property="og:image" id="og-image" content="https://pay.tianao1128.xyz/static/share_en.png?v=20261117c" />
+    <meta property="og:image" id="og-image" content="https://rail.aurellix.com/static/share_en.png?v=20261221" />
     <meta property="og:image:secure_url" id="og-image-secure"
-        content="https://pay.tianao1128.xyz/static/share_en.png?v=20261117c" />
+        content="https://rail.aurellix.com/static/share_en.png?v=20261221" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -41,36 +41,144 @@
         content="Aurellix Group · Aurellix Pay | Global Payment &amp; Settlement Platform" />
     <meta name="twitter:description" id="tw-desc"
         content="One-stop global collection, payout, FX, stablecoin conversion, merchant acquiring &amp; RWA ecosystem across 150+ markets." />
-    <meta name="twitter:image" id="tw-image" content="https://pay.tianao1128.xyz/static/share_en.png?v=20261117c" />
+    <meta name="twitter:image" id="tw-image" content="https://rail.aurellix.com/static/share_en.png?v=20261221" />
 
+    <!-- GEO:JSONLD:START -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "Organization",
+          "@id": "https://rail.aurellix.com/#organization",
           "name": "Aurellix Group · Aurellix Pay",
           "url": "https://rail.aurellix.com/",
-          "logo": "https://rail.aurellix.com/static/brand_icon.png",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://rail.aurellix.com/static/brand_icon.png"
+          },
           "email": "info@aurellix.com",
-          "sameAs": ["https://www.aurellix.com/", "https://t.me/cs_aurellix"]
+          "sameAs": [
+            "https://www.aurellix.com/",
+            "https://t.me/cs_aurellix"
+          ],
+          "subOrganization": {
+            "@type": "Organization",
+            "name": "EMIDA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+            "alternateName": "EMIDA Sp. z o.o.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "ul. Mickiewicza 39A, lok. 3",
+              "postalCode": "86-300",
+              "addressLocality": "Grudziądz",
+              "addressCountry": "PL"
+            },
+            "identifier": [
+              {
+                "@type": "PropertyValue",
+                "propertyID": "Polish RDWW (VASP)",
+                "value": "RDWW-1395"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "KRS",
+                "value": "0001116042"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "NIP",
+                "value": "8762511559"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "REGON",
+                "value": "529159700"
+              }
+            ]
+          }
         },
         {
           "@type": "WebSite",
+          "@id": "https://rail.aurellix.com/#website",
           "name": "Aurellix Pay",
           "url": "https://rail.aurellix.com/",
-          "inLanguage": ["en", "zh-CN"]
+          "inLanguage": [
+            "en",
+            "zh-CN"
+          ],
+          "publisher": {
+            "@id": "https://rail.aurellix.com/#organization"
+          }
         },
         {
           "@type": "FinancialService",
           "name": "Aurellix Pay Global Payment & Settlement",
           "url": "https://rail.aurellix.com/",
+          "inLanguage": "en",
+          "provider": {
+            "@id": "https://rail.aurellix.com/#organization"
+          },
           "areaServed": "Global (150+ Countries & Regions)",
-          "description": "Global collection, local payout, real-time FX, fiat-to-stablecoin conversion, merchant acquiring, and RWA settlement."
+          "description": "Aurellix Group flagship infrastructure: one-stop global collection, payout, multi-currency FX, fiat-to-stablecoin conversion, merchant acquiring & RWA ecosystem."
+        },
+        {
+          "@type": "FAQPage",
+          "inLanguage": "en",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What services does Aurellix Pay provide for global businesses?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aurellix Pay provides unified B2B cross-border payment infrastructure spanning 22-country local Virtual Accounts (VA), 19-currency zero-fee live FX, 33+ currency local bank clearing and 11-country 29 mobile e-wallet payouts, 26-fiat ⇄ USDT/USDC bi-directional conversion, 94-country merchant acquiring, and the RWA asset settlement ecosystem."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which countries support local Virtual Accounts (VA) for B2B collection?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Local buyer VA collection covers 22 markets across four regions: Americas, Europe & Middle East (5: US, Eurozone, UK, Canada, Bahrain/GCC), East & Southeast Asia (7: Hong Kong, Singapore, Indonesia, Thailand, Malaysia, Vietnam, Philippines), Latin America (5: Mexico, Brazil, Chile, Colombia, Peru), and Africa Emerging Markets (5: Nigeria, Ghana, Kenya, Uganda, Côte d'Ivoire), with official bank confirmation letters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does Fiat ⇄ Stablecoin conversion work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Global Conversion bridges 26 global fiats across 6 geographic regions with USDT and USDC on TRC20 and ERC20 networks. Corporate accounts benefit from bi-directional T+0 automated settlement, unified fiat and stablecoin ledgers, and whitelisted payout address protection."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What payout rails and mobile e-wallets are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Businesses can disburse funds via 33+ local bank clearing currencies (including ACH, Fedwire, SEPA Instant, FPS, SPEI, PIX, and SWIFT POBO) and 29 local mobile e-wallets across 11 countries, including DANA, OVO, GoPay, GCash, Maya, Touch 'n Go, MoMo, PIX Key, PagBank, PicPay, Easypaisa, bKash, M-Pesa, MTN Mobile Money, and OPay."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does a business complete onboarding and KYB verification?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Onboarding follows 4 steps: create a merchant account, submit one corporate KYB profile reusable across multiple rails, activate VA, conversion, or acquiring accounts on demand, and go live globally. Six B2B corporate entity types are eligible, including Hong Kong, Singapore, US, UK, EU, Vietnam, and Mainland China enterprises."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What compliance and security standards protect funds?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aurellix Pay operates under licensed global payment infrastructure including a Poland VASP registration, PCI DSS controls, real-time on-chain KYT and AML/CFT transaction screening, and mandatory whitelisted bank or wallet payout verification."
+              }
+            }
+          ]
         }
       ]
     }
     </script>
+    <!-- GEO:JSONLD:END -->
 
     <link rel="icon" href="static/brand_icon.png" />
     <script src="https://cdn.tailwindcss.com"></script>
@@ -159,8 +267,7 @@
                                     <span class="block text-xs font-extrabold text-slate-900"
                                         data-i18n="nav_sol_b2b">B2B Foreign Trade</span>
                                     <span class="block text-[0.7rem] text-slate-500 mt-0.5"
-                                        data-i18n="nav_sol_b2b_desc">Local-currency collect, FX &amp; supplier
-                                        payout</span>
+                                        data-i18n="nav_sol_b2b_desc">Local-currency collect, FX &amp; supplier payout</span>
                                 </span>
                             </a>
                             <a href="otc.html#solution" class="nav-popover-item">
@@ -190,8 +297,7 @@
                                     <span class="block text-xs font-extrabold text-slate-900"
                                         data-i18n="nav_sol_rwa">RWA Tokenization</span>
                                     <span class="block text-[0.7rem] text-slate-500 mt-0.5"
-                                        data-i18n="nav_sol_rwa_desc">Real-world asset mint &amp; global
-                                        settlement</span>
+                                        data-i18n="nav_sol_rwa_desc">Real-world asset mint &amp; global settlement</span>
                                 </span>
                             </a>
                         </div>
@@ -213,15 +319,14 @@
                                 aria-hidden="true"></i>
                         </button>
                         <div class="nav-popover">
-                            <a href="https://docs.rail.aurellix.com/" data-api-link="true" target="_blank"
+                            <a href="https://docs.rail.aurellix.com/en/" data-api-link="true" target="_blank"
                                 rel="noopener noreferrer" class="nav-popover-item">
                                 <span class="nav-popover-icon bg-slate-100 text-slate-700"><i class="fa-solid fa-code"
                                         aria-hidden="true"></i></span>
                                 <span>
-                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_api">API
-                                        Docs</span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_api">API Docs</span>
                                     <span class="block text-[0.7rem] text-slate-500 mt-0.5"
-                                        data-i18n="nav_api_desc">REST APIs, SDKs & Webhook reference</span>
+                                        data-i18n="nav_api_desc">REST APIs, SDKs &amp; Webhook reference</span>
                                 </span>
                             </a>
                             <a href="https://demo.rail.aurellix.com" target="_blank" rel="noopener noreferrer"
@@ -235,22 +340,21 @@
                                         data-i18n="nav_demo_desc">Live institutional checkout sandbox</span>
                                 </span>
                             </a>
-                            <a href="index.html#compliance" class="nav-popover-item">
+                            <a href="compliance.html" class="nav-popover-item">
                                 <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i
                                         class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
                                 <span>
                                     <span class="block text-xs font-extrabold text-slate-900"
-                                        data-i18n="nav_partners">Compliance & Ecosystem</span>
+                                        data-i18n="nav_partners">Compliance &amp; Ecosystem</span>
                                     <span class="block text-[0.7rem] text-slate-500 mt-0.5"
-                                        data-i18n="nav_partners_desc">Licensed rails & global settlement network</span>
+                                        data-i18n="nav_partners_desc">Licensed rails &amp; global settlement network</span>
                                 </span>
                             </a>
                             <a href="wallet.html" class="nav-popover-item">
                                 <span class="nav-popover-icon bg-violet-50 text-violet-600"><i
                                         class="fa-solid fa-wallet" aria-hidden="true"></i></span>
                                 <span>
-                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_wallet">App
-                                        Wallet</span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_wallet">App Wallet</span>
                                     <span class="block text-[0.7rem] text-slate-500 mt-0.5"
                                         data-i18n="nav_wallet_desc">Multi-asset payment &amp; RWA wallet app</span>
                                 </span>
@@ -277,9 +381,7 @@
                     </div>
                     <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer"
                         class="btn-contact px-4 py-2 rounded-xl text-xs flex items-center gap-1.5"
-                        data-i18n="nav_contact">
-                        Contact <i class="fa-brands fa-telegram text-sm" data-keep-icon="true" aria-hidden="true"></i>
-                    </a>
+                        data-i18n="nav_contact">Contact <i class="fa-brands fa-telegram text-sm" data-keep-icon="true" aria-hidden="true"></i></a>
                     <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer"
                         class="btn-primary px-5 py-2.5 rounded-xl text-xs" data-i18n="nav_portal">Merchant Portal</a>
                 </div>
@@ -311,17 +413,13 @@
                     data-i18n="nav_products">Products</div>
                 <div class="grid grid-cols-2 gap-2.5 text-sm font-bold">
                     <a href="fx.html#fx-va-matrix" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_collect">Global
-                        Collection</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_collect">Global Collection</a>
                     <a href="fx.html#fx-wallets" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_payout">Global
-                        Payout</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_payout">Global Payout</a>
                     <a href="otc.html" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_otc">FX &amp; Digital
-                        Conversion</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_otc">FX &amp; Digital Conversion</a>
                     <a href="index.html#acquiring" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_acq">Global
-                        Acquiring</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_acq">Global Acquiring</a>
                 </div>
             </div>
 
@@ -330,14 +428,11 @@
                     data-i18n="nav_solutions">Solutions</div>
                 <div class="grid grid-cols-2 gap-2.5 text-sm font-bold">
                     <a href="fx.html#fx-b2b" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_b2b">B2B Foreign
-                        Trade</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_b2b">B2B Foreign Trade</a>
                     <a href="otc.html#solution" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_otc">Fiat ⇄ Stablecoin
-                        Clearing</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_otc">Fiat ⇄ Stablecoin Clearing</a>
                     <a href="index.html#scenarios" onclick="AurellixV2.toggleMobileMenu(true)"
-                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_ecom">E-Commerce &amp;
-                        Digital</a>
+                        class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_ecom">E-Commerce &amp; Digital</a>
                     <a href="index.html#rwa" onclick="AurellixV2.toggleMobileMenu(true)"
                         class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_sol_rwa">RWA Tokenization</a>
                 </div>
@@ -351,7 +446,7 @@
                 <span data-i18n="nav_rwa">RWA Platform</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60" aria-hidden="true"></i>
             </a>
-            <a href="https://docs.rail.aurellix.com/" data-api-link="true" target="_blank" rel="noopener noreferrer"
+            <a href="https://docs.rail.aurellix.com/en/" data-api-link="true" target="_blank" rel="noopener noreferrer"
                 onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3"
                 data-i18n="nav_api">API Docs</a>
             <a href="https://demo.rail.aurellix.com" target="_blank" rel="noopener noreferrer"
@@ -364,8 +459,7 @@
                 data-i18n="nav_wallet">App Wallet</a>
         </nav>
         <div class="space-y-4 pt-1 mb-6">
-            <p class="text-xs font-extrabold text-slate-500 uppercase tracking-widest" data-i18n="mobile_lang_label">
-                Select Language</p>
+            <p class="text-xs font-extrabold text-slate-500 uppercase tracking-widest" data-i18n="mobile_lang_label">Select Language</p>
             <div class="grid grid-cols-2 gap-3">
                 <button type="button" onclick="changeLang('en'); AurellixV2.toggleMobileMenu(true);"
                     class="px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-bold text-slate-700 text-left cursor-pointer">English</button>
@@ -376,9 +470,7 @@
         <div class="space-y-3">
             <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer"
                 class="w-full btn-contact py-3.5 rounded-xl text-sm flex items-center justify-center gap-2"
-                data-i18n="nav_contact">
-                Contact <i class="fa-brands fa-telegram" data-keep-icon="true" aria-hidden="true"></i>
-            </a>
+                data-i18n="nav_contact">Contact <i class="fa-brands fa-telegram" data-keep-icon="true" aria-hidden="true"></i></a>
             <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer"
                 class="w-full btn-primary py-3.5 rounded-xl text-sm flex items-center justify-center"
                 data-i18n="nav_portal">Merchant Portal</a>
@@ -395,18 +487,16 @@
                             class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 mb-6">
                             <span class="w-2 h-2 rounded-full bg-[#0052ff]"></span>
                             <span class="text-[0.68rem] font-extrabold uppercase tracking-wider text-[#0052ff]"
-                                data-i18n="hero_badge">GLOBAL PAYMENT & SETTLEMENT INFRASTRUCTURE</span>
+                                data-i18n="hero_badge">AURELLIX GROUP · GLOBAL PAYMENT, CLEARING &amp; RWA INFRASTRUCTURE</span>
                         </div>
 
                         <h1 class="heading-xl text-slate-900 mb-4">
                             <span data-i18n="hero_h1_l1">Global Cross-Border</span><br>
-                            <span class="text-[#0052ff]" data-i18n="hero_h1_l2">Payment & Settlement</span>
+                            <span class="text-[#0052ff]" data-i18n="hero_h1_l2">Payment &amp; Settlement</span>
                         </h1>
 
-                        <p class="text-lg font-bold text-slate-700 mb-3" data-i18n="hero_subtitle">Localized Global
-                            Financial Infrastructure</p>
-                        <p class="text-sm text-slate-600 mb-7 max-w-lg" data-i18n="hero_desc">One-stop global
-                            collection, payout, multi-currency FX, stablecoin conversion &amp; acquiring.</p>
+                        <p class="text-lg font-bold text-slate-700 mb-3" data-i18n="hero_subtitle">Localized Global Financial Infrastructure</p>
+                        <p class="text-sm text-slate-600 mb-7 max-w-lg" data-i18n="hero_desc">One-stop global collection, payout, multi-currency FX, stablecoin conversion &amp; acquiring.</p>
 
                         <!-- 3 Concise Checkmarks -->
                         <div class="flex flex-wrap items-center gap-6 mb-9 text-sm font-bold text-slate-700">
@@ -454,8 +544,7 @@
                                 <!-- Top Floating Glass Card: Payout / Settlement Flow -->
                                 <div class="ax-glass-card p-5 max-w-sm float-ui">
                                     <div class="flex items-center justify-between mb-3">
-                                        <span class="text-xs font-bold text-sky-100" data-i18n="hero_vis_payout">Payout
-                                            · Instant Rail</span>
+                                        <span class="text-xs font-bold text-sky-100" data-i18n="hero_vis_payout">Payout · Instant Rail</span>
                                         <span
                                             class="px-2 py-0.5 rounded-full bg-emerald-400/20 text-emerald-200 text-[0.65rem] font-extrabold">T+0</span>
                                     </div>
@@ -466,8 +555,7 @@
                                             <span class="text-sm font-black">USD</span>
                                         </div>
                                         <div class="text-right">
-                                            <div class="text-[0.65rem] text-sky-200" data-i18n="hero_vis_amt">Send
-                                                Amount</div>
+                                            <div class="text-[0.65rem] text-sky-200" data-i18n="hero_vis_amt">Send Amount</div>
                                             <div class="text-lg font-black tabular-nums">$ 10,000.00</div>
                                         </div>
                                     </div>
@@ -480,8 +568,7 @@
                                 <!-- Bottom Visual Grid: Multi-Currency Flags + Local Accounts -->
                                 <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
                                     <div class="sm:col-span-5 ax-glass-card p-4">
-                                        <div class="text-xs font-bold text-sky-100 mb-3" data-i18n="hero_vis_multi">
-                                            Multi-Currency VA</div>
+                                        <div class="text-xs font-bold text-sky-100 mb-3" data-i18n="hero_vis_multi">Multi-Currency VA</div>
                                         <div class="grid grid-cols-3 gap-2.5 text-center">
                                             <div class="p-1.5 rounded-lg bg-white/10">
                                                 <img src="https://flagcdn.com/eu.svg" alt="EUR"
@@ -565,20 +652,17 @@
                     <div>
                         <div class="ax-number-line text-4xl sm:text-5xl font-900 text-slate-900 tracking-tight mb-2">
                             150<span class="text-[#0052ff]">+</span></div>
-                        <div class="text-sm font-bold text-slate-600" data-i18n="kpi_countries">Countries & Regions
-                        </div>
+                        <div class="text-sm font-bold text-slate-600" data-i18n="kpi_countries">Countries &amp; Regions</div>
                     </div>
                     <div>
                         <div class="ax-number-line text-4xl sm:text-5xl font-900 text-slate-900 tracking-tight mb-2">
                             50<span class="text-[#0052ff]">+</span></div>
-                        <div class="text-sm font-bold text-slate-600" data-i18n="kpi_currencies">Global & Local
-                            Currencies</div>
+                        <div class="text-sm font-bold text-slate-600" data-i18n="kpi_currencies">Global &amp; Local Currencies</div>
                     </div>
                     <div>
                         <div class="ax-number-line text-4xl sm:text-5xl font-900 text-slate-900 tracking-tight mb-2">
                             T<span class="text-[#0052ff]">+</span>0</div>
-                        <div class="text-sm font-bold text-slate-600" data-i18n="kpi_settlement">Fastest Live Settlement
-                        </div>
+                        <div class="text-sm font-bold text-slate-600" data-i18n="kpi_settlement">Fastest Live Settlement</div>
                     </div>
                     <div>
                         <div class="ax-number-line text-4xl sm:text-5xl font-900 text-slate-900 tracking-tight mb-2">
@@ -598,26 +682,19 @@
                     <div class="lg:col-span-5">
                         <h2 class="text-3xl sm:text-4xl font-900 text-slate-900 tracking-tight mb-3"
                             data-i18n="mod_col_title">Global Collection</h2>
-                        <p class="text-base font-bold text-slate-600 mb-8" data-i18n="mod_col_sub">One account to
-                            collect locally across global & emerging markets.</p>
+                        <p class="text-base font-bold text-slate-600 mb-8" data-i18n="mod_col_sub">One account to collect locally across global &amp; emerging markets.</p>
                         <div class="space-y-6 mb-8">
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_col_p1_t">
-                                    Multi-Account Management</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_col_p1_d">Open multi-currency bank & VA
-                                    accounts under one portal with unified flows.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_col_p1_t">Multi-Account Management</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_col_p1_d">Open multi-currency bank &amp; VA accounts under one portal with unified flows.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_col_p2_t">Native
-                                    Local-Currency Collect</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_col_p2_d">22+ markets (US, EU, SE Asia,
-                                    LatAm, Africa) credited directly with zero FX loss.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_col_p2_t">Native Local-Currency Collect</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_col_p2_d">22+ markets (US, EU, SE Asia, LatAm, Africa) credited directly with zero FX loss.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_col_p3_t">B2B &
-                                    Marketplace Ready</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_col_p3_d">Tailored for B2B foreign
-                                    trade, e-commerce platforms, logistics & ad tech.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_col_p3_t">B2B &amp; Marketplace Ready</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_col_p3_d">Tailored for B2B foreign trade, e-commerce platforms, logistics &amp; ad tech.</p>
                             </div>
                         </div>
                         <a href="fx.html"
@@ -645,8 +722,7 @@
                                     </div>
                                     <div>
                                         <div class="text-sm font-900 text-slate-900">Aurellix Treasury Ltd.</div>
-                                        <div class="text-xs text-slate-500" data-i18n="vis_col_acct">Multi-Currency VA
-                                            Portfolio</div>
+                                        <div class="text-xs text-slate-500" data-i18n="vis_col_acct">Multi-Currency VA Portfolio</div>
                                     </div>
                                 </div>
                                 <div class="space-y-3">
@@ -697,7 +773,7 @@
                             <div class="ax-float-card p-4 w-56 mt-3 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-2">
                                 <div
                                     class="flex items-center justify-between text-xs font-extrabold text-slate-800 mb-2.5">
-                                    <span data-i18n="vis_col_float2">Trade & Order Sync</span>
+                                    <span data-i18n="vis_col_float2">Trade &amp; Order Sync</span>
                                     <i class="fa-solid fa-rotate text-[#0052ff]" aria-hidden="true"></i>
                                 </div>
                                 <div class="flex items-center gap-2 text-[0.68rem] font-extrabold">
@@ -729,8 +805,7 @@
                                 </div>
                                 <div class="space-y-4">
                                     <div>
-                                        <div class="text-xs font-bold text-slate-500 mb-1.5" data-i18n="vis_fx_send">
-                                            Sell / Source Currency</div>
+                                        <div class="text-xs font-bold text-slate-500 mb-1.5" data-i18n="vis_fx_send">Sell / Source Currency</div>
                                         <div
                                             class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 flex items-center justify-between">
                                             <span class="text-lg font-900 text-slate-900 tabular-nums">100,000.00</span>
@@ -746,16 +821,14 @@
                                         <span
                                             class="w-8 h-8 rounded-full bg-blue-50 text-[#0052ff] flex items-center justify-center text-xs font-black"><i
                                                 class="fa-solid fa-percent" aria-hidden="true"></i></span>
-                                        <span class="text-xs font-bold text-slate-700" data-i18n="vis_fx_rate">Live
-                                            Rate: 1 USD = 1.00 USDT · 0.92 EUR</span>
+                                        <span class="text-xs font-bold text-slate-700" data-i18n="vis_fx_rate">Live Rate: 1 USD = 1.00 USDT · 0.92 EUR</span>
                                         <span hidden data-cny-hidden="true">Live Rate: 1 USD = 6.6700 CNY / 1.00 USDT</span>
                                         <span
                                             class="ml-auto px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[0.68rem] font-extrabold">60s</span>
                                     </div>
 
                                     <div>
-                                        <div class="text-xs font-bold text-slate-500 mb-1.5" data-i18n="vis_fx_recv">
-                                            Receive Amount</div>
+                                        <div class="text-xs font-bold text-slate-500 mb-1.5" data-i18n="vis_fx_recv">Receive Amount</div>
                                         <div
                                             class="p-3.5 rounded-xl border border-blue-200 bg-blue-50/40 flex items-center justify-between">
                                             <span class="text-lg font-900 text-[#0052ff] tabular-nums">100K USDT · 92K EUR</span>
@@ -776,8 +849,7 @@
                                     <span
                                         class="w-8 h-8 rounded-full bg-[#0052ff] text-white flex items-center justify-center text-xs font-black">AX</span>
                                     <div>
-                                        <div class="text-xs font-900 text-slate-900" data-i18n="vis_fx_float_t">Dual
-                                            Rail Liquidity</div>
+                                        <div class="text-xs font-900 text-slate-900" data-i18n="vis_fx_float_t">Dual Rail Liquidity</div>
                                         <div class="text-[0.65rem] text-slate-500">Fiat FX · Digital Conversion</div>
                                     </div>
                                 </div>
@@ -794,8 +866,7 @@
                                 <span
                                     class="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs"><i
                                         class="fa-solid fa-check" aria-hidden="true"></i></span>
-                                <span class="text-xs font-extrabold text-slate-800" data-i18n="vis_fx_zero">0 Conversion
-                                    Fee · T+0</span>
+                                <span class="text-xs font-extrabold text-slate-800" data-i18n="vis_fx_zero">0 Conversion Fee · T+0</span>
                             </div>
                         </div>
                     </div>
@@ -803,26 +874,19 @@
                     <div class="lg:col-span-5 order-1 lg:order-2">
                         <h2 class="text-3xl sm:text-4xl font-900 text-slate-900 tracking-tight mb-3"
                             data-i18n="mod_fx_title">FX &amp; Digital Conversion</h2>
-                        <p class="text-base font-bold text-slate-600 mb-8" data-i18n="mod_fx_sub">Two-way fiat &amp;
-                            stablecoin liquidity with zero FX markup and 60s rate lock.</p>
+                        <p class="text-base font-bold text-slate-600 mb-8" data-i18n="mod_fx_sub">Two-way fiat &amp; stablecoin liquidity with zero FX markup and 60s rate lock.</p>
                         <div class="space-y-6 mb-8">
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_fx_p1_t">
-                                    19-Currency Real-Time FX</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_fx_p1_d">Zero-fee bidirectional swaps
-                                    across 19 currencies with 60-second rate lock.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_fx_p1_t">19-Currency Real-Time FX</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_fx_p1_d">Zero-fee bidirectional swaps across 19 currencies with 60-second rate lock.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_fx_p2_t">26-Fiat
-                                    ⇄ Stablecoin Conversion</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_fx_p2_d">Deep T+0 settlement across
-                                    USDT & USDC (TRC20 / ERC20) and 26 fiat corridors.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_fx_p2_t">26-Fiat ⇄ Stablecoin Conversion</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_fx_p2_d">Deep T+0 settlement across USDT &amp; USDC (TRC20 / ERC20) and 26 fiat corridors.</p>
                             </div>
                             <div hidden data-cny-hidden="true">
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_fx_p3_t">
-                                    Compliant CNY Trade Settlement</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_fx_p3_d">Order-verified RMB
-                                    repatriation and mainland supplier settlement quotas.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_fx_p3_t">Compliant CNY Trade Settlement</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_fx_p3_d">Order-verified RMB repatriation and mainland supplier settlement quotas.</p>
                             </div>
                         </div>
                         <a href="otc.html"
@@ -842,26 +906,19 @@
                     <div class="lg:col-span-5">
                         <h2 class="text-3xl sm:text-4xl font-900 text-white tracking-tight mb-3"
                             data-i18n="mod_pay_title">Global Payout</h2>
-                        <p class="text-base font-bold text-sky-200 mb-8" data-i18n="mod_pay_sub">One-click instant
-                            disbursement to global banks & mobile wallets.</p>
+                        <p class="text-base font-bold text-sky-200 mb-8" data-i18n="mod_pay_sub">One-click instant disbursement to global banks &amp; mobile wallets.</p>
                         <div class="space-y-6 mb-8">
                             <div>
-                                <h3 class="text-base font-extrabold text-white mb-1" data-i18n="mod_pay_p1_t">
-                                    Same-Currency Zero Markup</h3>
-                                <p class="text-sm text-slate-300" data-i18n="mod_pay_p1_d">Pay suppliers directly from
-                                    multi-currency balances without extra conversions.</p>
+                                <h3 class="text-base font-extrabold text-white mb-1" data-i18n="mod_pay_p1_t">Same-Currency Zero Markup</h3>
+                                <p class="text-sm text-slate-300" data-i18n="mod_pay_p1_d">Pay suppliers directly from multi-currency balances without extra conversions.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-white mb-1" data-i18n="mod_pay_p2_t">33+ Local
-                                    & POBO SWIFT Rails</h3>
-                                <p class="text-sm text-slate-300" data-i18n="mod_pay_p2_d">Direct connection to SEPA,
-                                    FPS, ACH, PIX, SPEI & SWIFT POBO networks.</p>
+                                <h3 class="text-base font-extrabold text-white mb-1" data-i18n="mod_pay_p2_t">33+ Local &amp; POBO SWIFT Rails</h3>
+                                <p class="text-sm text-slate-300" data-i18n="mod_pay_p2_d">Direct connection to SEPA, FPS, ACH, PIX, SPEI &amp; SWIFT POBO networks.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-white mb-1" data-i18n="mod_pay_p3_t">11-Country
-                                    E-Wallet Instant Pay</h3>
-                                <p class="text-sm text-slate-300" data-i18n="mod_pay_p3_d">Batch payout to GCash, DANA,
-                                    GrabPay, PIX, bKash and 29 local wallets.</p>
+                                <h3 class="text-base font-extrabold text-white mb-1" data-i18n="mod_pay_p3_t">11-Country E-Wallet Instant Pay</h3>
+                                <p class="text-sm text-slate-300" data-i18n="mod_pay_p3_d">Batch payout to GCash, DANA, GrabPay, PIX, bKash and 29 local wallets.</p>
                             </div>
                         </div>
                         <a href="fx.html#fx-wallets"
@@ -883,7 +940,7 @@
                                 </div>
                                 <span
                                     class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[0.68rem] font-extrabold"
-                                    data-i18n="vis_pay_batch">Batch & API Ready</span>
+                                    data-i18n="vis_pay_batch">Batch &amp; API Ready</span>
                             </div>
 
                             <div class="space-y-3">
@@ -980,8 +1037,7 @@
 
                                 <div class="flex items-start justify-between mb-5 pb-4 border-b border-slate-100">
                                     <div>
-                                        <h3 class="text-sm font-900 text-slate-900" data-i18n="chk_title">Aurellix Pay
-                                            Checkout</h3>
+                                        <h3 class="text-sm font-900 text-slate-900" data-i18n="chk_title">Aurellix Pay Checkout</h3>
                                         <p class="text-[0.68rem] font-bold text-slate-400">REF: AURELLIX-PAY-8820</p>
                                     </div>
                                     <div class="text-right">
@@ -1040,10 +1096,8 @@
 
                             <!-- Floating Custom Brand Checkout Badge (Bottom-Left) -->
                             <div class="ax-float-card p-4 w-52 mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-0">
-                                <div class="text-xs font-900 text-slate-900 mb-1" data-i18n="vis_acq_custom">Embedded
-                                    Cashier</div>
-                                <div class="text-[0.68rem] text-slate-500 mb-2.5" data-i18n="vis_acq_settle">Fiat &
-                                    Stablecoin Settlement</div>
+                                <div class="text-xs font-900 text-slate-900 mb-1" data-i18n="vis_acq_custom">Embedded Cashier</div>
+                                <div class="text-[0.68rem] text-slate-500 mb-2.5" data-i18n="vis_acq_settle">Fiat &amp; Stablecoin Settlement</div>
                                 <div class="flex items-center gap-2">
                                     <span class="w-5 h-3.5 rounded bg-[#0052ff]"></span>
                                     <span class="w-5 h-3.5 rounded bg-emerald-600"></span>
@@ -1056,26 +1110,19 @@
                     <div class="lg:col-span-6 order-1 lg:order-2">
                         <h2 class="text-3xl sm:text-4xl font-900 text-slate-900 tracking-tight mb-3"
                             data-i18n="mod_acq_title">Global Acquiring</h2>
-                        <p class="text-base font-bold text-slate-600 mb-8" data-i18n="mod_acq_sub">Single integration
-                            for 94+ countries across cards, local wallets & stablecoin checkout.</p>
+                        <p class="text-base font-bold text-slate-600 mb-8" data-i18n="mod_acq_sub">Single integration for 94+ countries across cards, local wallets &amp; stablecoin checkout.</p>
                         <div class="space-y-6 mb-8">
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_acq_p1_t">Fiat ⇄
-                                    Stablecoin Two-Way Acquiring</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_acq_p1_d">Accept local APMs or
-                                    stablecoins with automated settlement in USDT or local fiat.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_acq_p1_t">Fiat ⇄ Stablecoin Two-Way Acquiring</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_acq_p1_d">Accept local APMs or stablecoins with automated settlement in USDT or local fiat.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_acq_p2_t">
-                                    Payment Links, QR & Mini-App</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_acq_p2_d">Zero-code pay links, hosted
-                                    cashier, REST APIs and embedded Telegram mini-apps.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_acq_p2_t">Payment Links, QR &amp; Mini-App</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_acq_p2_d">Zero-code pay links, hosted cashier, REST APIs and embedded Telegram mini-apps.</p>
                             </div>
                             <div>
-                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_acq_p3_t">94+
-                                    Countries Verified Coverage</h3>
-                                <p class="text-sm text-slate-500" data-i18n="mod_acq_p3_d">Supporting 50+ fiat
-                                    currencies and 30+ local APMs worldwide.</p>
+                                <h3 class="text-base font-extrabold text-slate-900 mb-1" data-i18n="mod_acq_p3_t">94+ Countries Verified Coverage</h3>
+                                <p class="text-sm text-slate-500" data-i18n="mod_acq_p3_d">Supporting 50+ fiat currencies and 30+ local APMs worldwide.</p>
                             </div>
                         </div>
 
@@ -1117,8 +1164,7 @@
         <section id="onboarding" class="py-16 lg:py-20 bg-[#f8fafc] border-t border-slate-100 reveal">
             <div class="max-w-7xl mx-auto px-5 lg:px-8">
                 <div class="text-center mb-12">
-                    <h2 class="text-3xl font-900 text-slate-900 tracking-tight" data-i18n="step_title">Start Global
-                        Payments in 4 Steps</h2>
+                    <h2 class="text-3xl font-900 text-slate-900 tracking-tight" data-i18n="step_title">Start Global Payments in 4 Steps</h2>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -1149,8 +1195,7 @@
                         </div>
                         <div class="text-[0.68rem] font-black text-amber-600 uppercase tracking-widest mb-1">03</div>
                         <h3 class="text-base font-900 text-slate-900 mb-1" data-i18n="step3_t">Open Accounts</h3>
-                        <p class="text-xs text-slate-500" data-i18n="step3_d">Enable VA, Conversion &amp; Acquiring
-                            rails</p>
+                        <p class="text-xs text-slate-500" data-i18n="step3_d">Enable VA, Conversion &amp; Acquiring rails</p>
                     </div>
 
                     <div class="bento-card p-6 rounded-2xl text-center relative">
@@ -1160,7 +1205,7 @@
                         </div>
                         <div class="text-[0.68rem] font-black text-emerald-600 uppercase tracking-widest mb-1">04</div>
                         <h3 class="text-base font-900 text-slate-900 mb-1" data-i18n="step4_t">Go Global Live</h3>
-                        <p class="text-xs text-slate-500" data-i18n="step4_d">Collect, swap & settle globally</p>
+                        <p class="text-xs text-slate-500" data-i18n="step4_d">Collect, swap &amp; settle globally</p>
                     </div>
                 </div>
             </div>
@@ -1171,10 +1216,8 @@
             <div class="max-w-7xl mx-auto px-5 lg:px-8">
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
                     <div>
-                        <h2 class="text-3xl font-900 text-slate-900 tracking-tight mb-2" data-i18n="ind_title">Built for
-                            Every Global Industry</h2>
-                        <p class="text-sm text-slate-500" data-i18n="ind_sub">Seamless financial rails across B2B
-                            foreign trade, e-commerce, digital platforms & creator payouts.</p>
+                        <h2 class="text-3xl font-900 text-slate-900 tracking-tight mb-2" data-i18n="ind_title">Built for Every Global Industry</h2>
+                        <p class="text-sm text-slate-500" data-i18n="ind_sub">Seamless financial rails across B2B foreign trade, e-commerce, digital platforms &amp; creator payouts.</p>
                     </div>
                 </div>
 
@@ -1185,8 +1228,7 @@
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/35 to-transparent p-6 flex flex-col justify-end">
                             <h3 class="text-lg font-900 text-white mb-1" data-i18n="ind1_t">B2B Foreign Trade</h3>
-                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind1_d">Local collect, FX & supplier pay
-                            </p>
+                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind1_d">Local collect, FX &amp; supplier pay</p>
                             <span class="text-xs font-extrabold text-sky-300 inline-flex items-center gap-1"><span
                                     data-i18n="btn_learn_more">Learn More</span> <i
                                     class="fa-solid fa-arrow-right text-[0.65rem]" aria-hidden="true"></i></span>
@@ -1197,9 +1239,8 @@
                         <img src="static/industry1.png" alt="E-Commerce & Retail" class="w-full h-full object-cover" />
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/35 to-transparent p-6 flex flex-col justify-end">
-                            <h3 class="text-lg font-900 text-white mb-1" data-i18n="ind2_t">E-Commerce & Retail</h3>
-                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind2_d">Global checkout & platform
-                                settlement</p>
+                            <h3 class="text-lg font-900 text-white mb-1" data-i18n="ind2_t">E-Commerce &amp; Retail</h3>
+                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind2_d">Global checkout &amp; platform settlement</p>
                             <span class="text-xs font-extrabold text-sky-300 inline-flex items-center gap-1"><span
                                     data-i18n="btn_learn_more">Learn More</span> <i
                                     class="fa-solid fa-arrow-right text-[0.65rem]" aria-hidden="true"></i></span>
@@ -1212,8 +1253,7 @@
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/35 to-transparent p-6 flex flex-col justify-end">
                             <h3 class="text-lg font-900 text-white mb-1" data-i18n="ind3_t">Digital &amp; Gaming</h3>
-                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind3_d">94+ country pay-in &amp; instant
-                                settlement</p>
+                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind3_d">94+ country pay-in &amp; instant settlement</p>
                             <span class="text-xs font-extrabold text-sky-300 inline-flex items-center gap-1"><span
                                     data-i18n="btn_learn_more">Learn More</span> <i
                                     class="fa-solid fa-arrow-right text-[0.65rem]" aria-hidden="true"></i></span>
@@ -1225,9 +1265,8 @@
                             class="w-full h-full object-cover" />
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/35 to-transparent p-6 flex flex-col justify-end">
-                            <h3 class="text-lg font-900 text-white mb-1" data-i18n="ind4_t">MCN & Global Payroll</h3>
-                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind4_d">Instant e-wallet & batch payouts
-                            </p>
+                            <h3 class="text-lg font-900 text-white mb-1" data-i18n="ind4_t">MCN &amp; Global Payroll</h3>
+                            <p class="text-xs text-slate-200 mb-3" data-i18n="ind4_d">Instant e-wallet &amp; batch payouts</p>
                             <span class="text-xs font-extrabold text-sky-300 inline-flex items-center gap-1"><span
                                     data-i18n="btn_learn_more">Learn More</span> <i
                                     class="fa-solid fa-arrow-right text-[0.65rem]" aria-hidden="true"></i></span>
@@ -1239,18 +1278,14 @@
                 <div id="rwa" class="pt-4">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
                         <div>
-                            <h3 class="text-lg font-900 text-slate-900" data-i18n="rwa_title">RWA Asset Settlement
-                                Ecosystem</h3>
-                            <span class="text-xs font-bold text-slate-500" data-i18n="rwa_tag">Compliant Minting &amp;
-                                Global Payouts</span>
+                            <h3 class="text-lg font-900 text-slate-900" data-i18n="rwa_title">RWA Asset Settlement Ecosystem</h3>
+                            <span class="text-xs font-bold text-slate-500" data-i18n="rwa_tag">Compliant Minting &amp; Global Payouts</span>
                         </div>
                         <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank"
                             rel="noopener noreferrer"
                             class="btn-contact px-4 py-2 rounded-xl text-xs inline-flex items-center gap-1.5 self-start sm:self-auto shrink-0"
-                            data-i18n="rwa_portal_btn">
-                            RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-[0.65rem]"
-                                data-keep-icon="true" aria-hidden="true"></i>
-                        </a>
+                            data-i18n="rwa_portal_btn">RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-[0.65rem]"
+                                data-keep-icon="true" aria-hidden="true"></i></a>
                     </div>
                     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
                         <div class="ax-photo-card h-44">
@@ -1274,7 +1309,7 @@
                                 class="w-full h-full object-cover" />
                             <div
                                 class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/20 to-transparent p-4 flex flex-col justify-end">
-                                <div class="text-sm font-900 text-white" data-i18n="rwa3_t">Minerals & Energy</div>
+                                <div class="text-sm font-900 text-white" data-i18n="rwa3_t">Minerals &amp; Energy</div>
                                 <div class="text-[0.68rem] text-slate-300" data-i18n="rwa3_d">Trade Treasury Rail</div>
                             </div>
                         </div>
@@ -1304,10 +1339,8 @@
         <section id="compliance" class="py-16 lg:py-20 bg-[#f8fafc] border-t border-slate-100 reveal">
             <div class="max-w-7xl mx-auto px-5 lg:px-8">
                 <div class="text-center mb-10">
-                    <h2 class="text-3xl font-900 text-slate-900 tracking-tight mb-2" data-i18n="comp_title">Security,
-                        Compliance & Networks</h2>
-                    <p class="text-sm text-slate-500" data-i18n="comp_sub">Licensed global infrastructure safeguarded by
-                        bank-grade security & on-chain KYT</p>
+                    <h2 class="text-3xl font-900 text-slate-900 tracking-tight mb-2" data-i18n="comp_title">Security, Compliance &amp; Networks</h2>
+                    <p class="text-sm text-slate-500" data-i18n="comp_sub">Licensed global infrastructure safeguarded by bank-grade security &amp; on-chain KYT</p>
                 </div>
 
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
@@ -1315,7 +1348,7 @@
                         <img src="https://flagcdn.com/pl.svg" alt="Poland"
                             class="w-8 h-6 mx-auto rounded-sm object-cover border border-slate-200 mb-3" />
                         <div class="text-xs font-900 text-slate-900" data-i18n="comp3_t">Poland VASP</div>
-                        <div class="text-[0.68rem] text-slate-500 mt-1" data-i18n="comp3_d">EU Digital Asset</div>
+                        <div class="text-[0.68rem] text-slate-500 mt-1" data-i18n="comp3_d">EU Digital Asset · RDWW-1395</div>
                     </div>
                     <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center">
                         <div class="w-8 h-6 mx-auto mb-3 flex items-center justify-center text-[#0052ff] text-lg"><i
@@ -1337,16 +1370,89 @@
                         <div class="text-[0.68rem] text-slate-500 mt-1" data-i18n="comp6_d">Multi-Chain Rail</div>
                     </div>
                 </div>
+
+                <div class="mt-8 text-center">
+                    <a href="compliance.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-[#0052ff] hover:text-[#0052ff] text-slate-800 text-xs font-extrabold transition shadow-sm">
+                        <i class="fa-solid fa-shield-halved text-[#0052ff]" aria-hidden="true"></i>
+                        <span data-i18n="comp_verify_btn">View Compliance &amp; Entity Verification</span>
+                        <i class="fa-solid fa-arrow-right text-[0.65rem]" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6.5 Frequently Asked Questions -->
+        <section id="faq" class="py-16 lg:py-20 bg-white border-t border-slate-100 reveal">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#0052ff] text-xs font-extrabold uppercase tracking-widest mb-3" data-i18n="faq_tag">FAQ</span>
+                    <h2 class="text-3xl font-900 text-slate-900 tracking-tight mb-2" data-i18n="faq_title">Frequently Asked Questions</h2>
+                    <p class="text-sm text-slate-500" data-i18n="faq_sub">Key facts about Aurellix Pay global rails, settlement coverage, onboarding, and compliance.</p>
+                </div>
+                <div class="space-y-3">
+                    <details class="ax-accordion" open>
+                        <summary>
+                            <span data-i18n="faq_q1">What services does Aurellix Pay provide for global businesses?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="faq_a1">Aurellix Pay provides unified B2B cross-border payment infrastructure spanning 22-country local Virtual Accounts (VA), 19-currency zero-fee live FX, 33+ currency local bank clearing and 11-country 29 mobile e-wallet payouts, 26-fiat ⇄ USDT/USDC bi-directional conversion, 94-country merchant acquiring, and the RWA asset settlement ecosystem.</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span data-i18n="faq_q2">Which countries support local Virtual Accounts (VA) for B2B collection?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="faq_a2">Local buyer VA collection covers 22 markets across four regions: Americas, Europe &amp; Middle East (5: US, Eurozone, UK, Canada, Bahrain/GCC), East &amp; Southeast Asia (7: Hong Kong, Singapore, Indonesia, Thailand, Malaysia, Vietnam, Philippines), Latin America (5: Mexico, Brazil, Chile, Colombia, Peru), and Africa Emerging Markets (5: Nigeria, Ghana, Kenya, Uganda, Côte d'Ivoire), with official bank confirmation letters.</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span data-i18n="faq_q3">How does Fiat ⇄ Stablecoin conversion work?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="faq_a3">Global Conversion bridges 26 global fiats across 6 geographic regions with USDT and USDC on TRC20 and ERC20 networks. Corporate accounts benefit from bi-directional T+0 automated settlement, unified fiat and stablecoin ledgers, and whitelisted payout address protection.</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span data-i18n="faq_q4">What payout rails and mobile e-wallets are supported?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="faq_a4">Businesses can disburse funds via 33+ local bank clearing currencies (including ACH, Fedwire, SEPA Instant, FPS, SPEI, PIX, and SWIFT POBO) and 29 local mobile e-wallets across 11 countries, including DANA, OVO, GoPay, GCash, Maya, Touch 'n Go, MoMo, PIX Key, PagBank, PicPay, Easypaisa, bKash, M-Pesa, MTN Mobile Money, and OPay.</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span data-i18n="faq_q5">How does a business complete onboarding and KYB verification?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="faq_a5">Onboarding follows 4 steps: create a merchant account, submit one corporate KYB profile reusable across multiple rails, activate VA, conversion, or acquiring accounts on demand, and go live globally. Six B2B corporate entity types are eligible, including Hong Kong, Singapore, US, UK, EU, Vietnam, and Mainland China enterprises.</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span data-i18n="faq_q6">What compliance and security standards protect funds?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="faq_a6">Aurellix Pay operates under licensed global payment infrastructure including a Poland VASP registration, PCI DSS controls, real-time on-chain KYT and AML/CFT transaction screening, and mandatory whitelisted bank or wallet payout verification.</p>
+                        </div>
+                    </details>
+                </div>
             </div>
         </section>
 
         <!-- 7. Slogan CTA Banner -->
         <section class="py-16 lg:py-20 bg-gradient-to-r from-[#003cc2] via-[#0052ff] to-[#0284c7] text-white">
             <div class="max-w-4xl mx-auto px-5 lg:px-8 text-center">
-                <h2 class="text-3xl sm:text-4xl font-900 tracking-tight mb-3" data-i18n="cta_banner_title">Open Aurellix
-                    Pay &amp; Power Global Payments</h2>
-                <p class="text-sm sm:text-base text-sky-100 mb-8" data-i18n="cta_banner_desc">One-stop global treasury
-                    infrastructure for B2B collection, payout, FX, stablecoin conversion &amp; acquiring.</p>
+                <h2 class="text-3xl sm:text-4xl font-900 tracking-tight mb-3" data-i18n="cta_banner_title">Open Aurellix Pay &amp; Power Global Payments</h2>
+                <p class="text-sm sm:text-base text-sky-100 mb-8" data-i18n="cta_banner_desc">One-stop global treasury infrastructure for B2B collection, payout, FX, stablecoin conversion &amp; acquiring.</p>
                 <div class="flex flex-wrap justify-center gap-4">
                     <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer"
                         class="px-7 py-3.5 rounded-xl bg-white text-[#0052ff] font-extrabold text-sm hover:bg-slate-100 transition inline-flex items-center gap-2">
@@ -1355,9 +1461,7 @@
                     </a>
                     <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer"
                         class="px-7 py-3.5 rounded-xl bg-white/15 border border-white/30 text-white font-extrabold text-sm hover:bg-white/25 transition inline-flex items-center gap-2"
-                        data-i18n="nav_contact">
-                        Contact <i class="fa-brands fa-telegram text-base" data-keep-icon="true" aria-hidden="true"></i>
-                    </a>
+                        data-i18n="nav_contact">Contact <i class="fa-brands fa-telegram text-base" data-keep-icon="true" aria-hidden="true"></i></a>
                 </div>
             </div>
         </section>
@@ -1369,8 +1473,7 @@
             <div class="grid grid-cols-1 md:grid-cols-12 gap-10 mb-10">
                 <div class="md:col-span-5">
                     <img src="static/logo.png" alt="Aurellix Pay" style="width: 126px; margin-bottom: 16px;" />
-                    <p class="text-white/70 text-[0.8rem] leading-relaxed max-w-xs mb-5" data-i18n="footer_desc">
-                        Aurellix Group provides global treasury infrastructure spanning Pay, Conversion, and RWA.</p>
+                    <p class="text-white/70 text-[0.8rem] leading-relaxed max-w-xs mb-5" data-i18n="footer_desc">Aurellix Group operates global treasury &amp; payment infrastructure spanning Pay (B2B collection, payout &amp; acquiring), Global Conversion (fiat ⇄ stablecoin clearing), and the RWA Platform.</p>
                     <div class="flex flex-wrap items-center gap-2.5">
                         <a href="index.html" id="pay-site-link"
                             class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
@@ -1413,7 +1516,7 @@
                     <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5"
                         data-i18n="footer_resources">Resources</h4>
                     <ul class="space-y-3 text-[0.82rem]">
-                        <li><a href="https://docs.rail.aurellix.com/" target="_blank" rel="noopener noreferrer"
+                        <li><a href="https://docs.rail.aurellix.com/en/" target="_blank" rel="noopener noreferrer"
                                 class="text-white/80 hover:text-white transition inline-flex items-center gap-1"
                                 data-i18n="nav_api">API Docs <i
                                     class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50"
@@ -1424,10 +1527,15 @@
                                     class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50"
                                     data-keep-icon="true" aria-hidden="true"></i></a></li>
                         <li><a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer"
-                                class="text-white/80 hover:text-white transition" data-i18n="nav_portal">Merchant
-                                Portal</a></li>
+                                class="text-white/80 hover:text-white transition" data-i18n="nav_portal">Merchant Portal</a></li>
                         <li><a href="wallet.html" class="text-white/80 hover:text-white transition"
                                 data-i18n="nav_wallet">App Wallet</a></li>
+                        <li><a href="compliance.html" class="text-white/80 hover:text-white transition"
+                                data-i18n="nav_compliance">Compliance &amp; Licenses</a></li>
+                        <li><a href="guides/index.html" class="text-white/80 hover:text-white transition"
+                                data-i18n="nav_guides">Corridor Guides</a></li>
+                        <li><a href="glossary.html" class="text-white/80 hover:text-white transition"
+                                data-i18n="nav_glossary">Payment Glossary</a></li>
                     </ul>
                 </div>
                 <div class="md:col-span-2">
@@ -1441,8 +1549,7 @@
                 </div>
             </div>
             <div class="border-t border-white/10 pt-6 flex flex-col items-center gap-3 text-center">
-                <p class="text-white/50 text-xs" data-i18n="copyright">© 2026 Aurellix Group · Aurellix Pay. All rights
-                    reserved.</p>
+                <p class="text-white/50 text-xs" data-i18n="copyright">© 2026 Aurellix Group · Aurellix Pay. All rights reserved.</p>
                 <div class="flex items-center gap-4 text-xs">
                     <a href="privacy.html" class="text-white/60 hover:text-white transition"
                         data-i18n="footer_privacy">Privacy Policy</a>
@@ -1580,10 +1687,26 @@
                 comp_title: 'Security, Compliance & Networks',
                 comp_sub: 'Licensed global infrastructure safeguarded by bank-grade security & on-chain KYT',
                 comp3_t: 'Poland VASP',
-                comp3_d: 'EU Digital Asset',
+                comp3_d: 'EU Digital Asset · RDWW-1395',
+                comp_verify_btn: 'View Compliance & Entity Verification',
                 comp4_d: 'Real-Time Risk',
                 comp5_d: 'Global Clearing',
-                comp6_d: 'Multi-Chain Rail'
+                comp6_d: 'Multi-Chain Rail',
+                faq_tag: 'FAQ',
+                faq_title: 'Frequently Asked Questions',
+                faq_sub: 'Key facts about Aurellix Pay global rails, settlement coverage, onboarding, and compliance.',
+                faq_q1: 'What services does Aurellix Pay provide for global businesses?',
+                faq_a1: 'Aurellix Pay provides unified B2B cross-border payment infrastructure spanning 22-country local Virtual Accounts (VA), 19-currency zero-fee live FX, 33+ currency local bank clearing and 11-country 29 mobile e-wallet payouts, 26-fiat ⇄ USDT/USDC bi-directional conversion, 94-country merchant acquiring, and the RWA asset settlement ecosystem.',
+                faq_q2: 'Which countries support local Virtual Accounts (VA) for B2B collection?',
+                faq_a2: "Local buyer VA collection covers 22 markets across four regions: Americas, Europe & Middle East (5: US, Eurozone, UK, Canada, Bahrain/GCC), East & Southeast Asia (7: Hong Kong, Singapore, Indonesia, Thailand, Malaysia, Vietnam, Philippines), Latin America (5: Mexico, Brazil, Chile, Colombia, Peru), and Africa Emerging Markets (5: Nigeria, Ghana, Kenya, Uganda, Côte d'Ivoire), with official bank confirmation letters.",
+                faq_q3: 'How does Fiat ⇄ Stablecoin conversion work?',
+                faq_a3: 'Global Conversion bridges 26 global fiats across 6 geographic regions with USDT and USDC on TRC20 and ERC20 networks. Corporate accounts benefit from bi-directional T+0 automated settlement, unified fiat and stablecoin ledgers, and whitelisted payout address protection.',
+                faq_q4: 'What payout rails and mobile e-wallets are supported?',
+                faq_a4: "Businesses can disburse funds via 33+ local bank clearing currencies (including ACH, Fedwire, SEPA Instant, FPS, SPEI, PIX, and SWIFT POBO) and 29 local mobile e-wallets across 11 countries, including DANA, OVO, GoPay, GCash, Maya, Touch 'n Go, MoMo, PIX Key, PagBank, PicPay, Easypaisa, bKash, M-Pesa, MTN Mobile Money, and OPay.",
+                faq_q5: 'How does a business complete onboarding and KYB verification?',
+                faq_a5: 'Onboarding follows 4 steps: create a merchant account, submit one corporate KYB profile reusable across multiple rails, activate VA, conversion, or acquiring accounts on demand, and go live globally. Six B2B corporate entity types are eligible, including Hong Kong, Singapore, US, UK, EU, Vietnam, and Mainland China enterprises.',
+                faq_q6: 'What compliance and security standards protect funds?',
+                faq_a6: 'Aurellix Pay operates under licensed global payment infrastructure including a Poland VASP registration, PCI DSS controls, real-time on-chain KYT and AML/CFT transaction screening, and mandatory whitelisted bank or wallet payout verification.'
             },
             zh: {
                 hero_badge: 'Aurellix 集团 · 全球跨境收付、承兑与 RWA 清结算基座',
@@ -1697,10 +1820,26 @@
                 comp_title: '安全合规资质与清算网络',
                 comp_sub: '全球持牌架构与金融机构合作网络，全程护航每一笔企业资金流动',
                 comp3_t: '波兰 VASP 资质',
-                comp3_d: '欧盟数字资产牌照',
+                comp3_d: '欧盟数字资产牌照 · RDWW-1395',
+                comp_verify_btn: '查看合规资质与主体核验',
                 comp4_d: '全链路实时风控',
                 comp5_d: '直连多国本地清算',
-                comp6_d: '全链清结算支持'
+                comp6_d: '全链清结算支持',
+                faq_tag: '常见问题',
+                faq_title: '常见问题解答 (FAQ)',
+                faq_sub: '快速了解 Aurellix Pay 的全球收付通道、清算覆盖、企业准入与合规风控机制。',
+                faq_q1: 'Aurellix Pay 为企业提供哪些全球跨境支付服务？',
+                faq_a1: 'Aurellix Pay 提供一站式 B2B 跨境资金基础设施，涵盖 22 国本地虚拟收款账户 (VA)、19 币种 0 手续费实时换汇、33+ 币种本地银行清算与 11 国 29 种电子钱包下发、26 国法币 ⇄ USDT/USDC 双向承兑、94 国聚合收单及 RWA 资产清结算生态。',
+                faq_q2: '全球收款支持哪些国家的本地虚拟收款账户 (VA)？',
+                faq_a2: '本地收款账户覆盖 4 大区域共 22 个市场：欧美与中东 5 个（美国、欧元区、英国、加拿大、巴林与中东），东南亚与东亚 7 个（中国香港、新加坡、印尼、泰国、马来西亚、越南、菲律宾），拉丁美洲 5 个（墨西哥、巴西、智利、哥伦比亚、秘鲁），非洲新兴市场 5 个（尼日利亚、加纳、肯尼亚、乌干达、科特迪瓦），支持开具官方银行开户证明信。',
+                faq_q3: '法币与稳定币双向承兑支持哪些币种与链上网络？',
+                faq_a3: '全球承兑打通 6 大地理区域 26 种法币与 USDT / USDC 双向兑换，支持 TRC20 与 ERC20 链上充提。企业可享受自动化 T+0 交割、法币与稳定币统一账本以及出金白名单地址保护。',
+                faq_q4: '全球付款支持哪些本地清算网络和电子钱包？',
+                faq_a4: '支持 33+ 币种本地银行清算网络（如 ACH、Fedwire、SEPA Instant、FPS、SPEI、PIX 及 SWIFT 同名 POBO），同时支持 11 国 29 种移动电子钱包实时下发，包括 DANA、OVO、GoPay、GCash、Maya、Touch \'n Go、MoMo、PIX Key、PagBank、PicPay、Easypaisa、bKash、M-Pesa、MTN Mobile Money 与 OPay。',
+                faq_q5: '企业如何申请开通账户并完成 KYB 认证？',
+                faq_a5: '开通仅需 4 步：在线注册企业账号、提交一套可复用的企业 KYB 资料、按需开通收款/换汇/承兑/收单账户、即可开启全球收付。支持中国香港、新加坡、美英欧、越南及中国大陆等 6 类 B2B 企业注册主体申请。',
+                faq_q6: 'Aurellix Pay 如何保障合规与资金安全？',
+                faq_a6: 'Aurellix Pay 依托波兰 VASP 注册资质及多法域合规网络运行，结合 PCI DSS 安全标准、全链路实时链上 KYT 与 AML/CFT 筛查，以及强制同名银行/白名单钱包出金机制，全程护航企业资金安全。'
             }
         };
 

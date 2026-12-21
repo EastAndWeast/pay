@@ -3,65 +3,290 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://rail.aurellix.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://rail.aurellix.com/fx.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/fx.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/fx.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/fx.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/fx.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/fx.html"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/fx.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/fx.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/fx.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/fx.html"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rail.aurellix.com/otc.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/otc.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/otc.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/otc.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/otc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/otc.html"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/otc.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/otc.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/otc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/otc.html"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rail.aurellix.com/coverage.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/coverage.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/coverage.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/coverage.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/coverage.html"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/coverage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/coverage.html"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rail.aurellix.com/wallet.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/wallet.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/wallet.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/wallet.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/wallet.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/wallet.html"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/wallet.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/wallet.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/wallet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/wallet.html"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rail.aurellix.com/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/privacy.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/privacy.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/privacy.html"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/privacy.html"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://rail.aurellix.com/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/terms.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://rail.aurellix.com/terms.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/terms.html"/>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/terms.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/compliance.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/compliance.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/compliance.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/compliance.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/glossary.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/glossary.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/glossary.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/glossary.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/index.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/index.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/brazil-pix-b2b.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/brazil-pix-b2b.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/brazil-pix-b2b.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/brazil-pix-b2b.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/brazil-pix-b2b.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/brazil-pix-b2b.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/brazil-pix-b2b.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/brazil-pix-b2b.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/southeast-asia-rails.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/southeast-asia-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/southeast-asia-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/southeast-asia-rails.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/southeast-asia-rails.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/southeast-asia-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/southeast-asia-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/southeast-asia-rails.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/africa-emerging-rails.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/africa-emerging-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/africa-emerging-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/africa-emerging-rails.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/africa-emerging-rails.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/africa-emerging-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/africa-emerging-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/africa-emerging-rails.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/latam-local-rails.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/latam-local-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/latam-local-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/latam-local-rails.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/latam-local-rails.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/latam-local-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/latam-local-rails.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/latam-local-rails.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/fiat-stablecoin-settlement.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/fiat-stablecoin-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/fiat-stablecoin-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/fiat-stablecoin-settlement.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/fiat-stablecoin-settlement.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/fiat-stablecoin-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/fiat-stablecoin-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/fiat-stablecoin-settlement.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/guides/local-va-vs-swift.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/local-va-vs-swift.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/local-va-vs-swift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/local-va-vs-swift.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rail.aurellix.com/zh/guides/local-va-vs-swift.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/local-va-vs-swift.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/local-va-vs-swift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/local-va-vs-swift.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

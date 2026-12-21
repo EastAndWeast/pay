@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">东南亚 6 国本地收款与电子钱包批量下发指南 | Aurellix Pay</title>
+    <meta name="description" content="汇总新加坡（FAST）、印尼（BI-FAST 与 DANA/OVO/GoPay）、泰国（PromptPay 与 TrueMoney）、马来西亚（DuitNow 与 TNG）、越南（NAPAS 247 与 MoMo）及菲律宾（InstaPay 与 GCash）实操通道与限额。" />
+    <meta name="keywords" content="东南亚 B2B 支付, 印尼 BI-FAST DANA, 菲律宾 GCash Maya, 马来西亚 DuitNow, 越南 NAPAS MoMo, 泰国 PromptPay" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0052ff" />
+    <link rel="canonical" href="https://rail.aurellix.com/zh/guides/southeast-asia-rails.html" />
+    <link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/southeast-asia-rails.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/southeast-asia-rails.html" />
+    <link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/southeast-asia-rails.html" />
+
+    <!-- Open Graph / Telegram / WhatsApp -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://rail.aurellix.com/zh/guides/southeast-asia-rails.html" />
+    <meta property="og:locale" id="og-locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" id="og-title" content="东南亚 6 国本地收款与电子钱包批量下发指南 | Aurellix Pay" />
+    <meta property="og:description" id="og-desc" content="汇总新加坡（FAST）、印尼（BI-FAST 与 DANA/OVO/GoPay）、泰国（PromptPay 与 TrueMoney）、马来西亚（DuitNow 与 TNG）、越南（NAPAS 247 与 MoMo）及菲律宾（InstaPay 与 GCash）实操通道与限额。" />
+    <meta property="og:image" id="og-image" content="https://rail.aurellix.com/static/share_zh.png?v=20261221" />
+    <meta property="og:image:secure_url" id="og-image-secure" content="https://rail.aurellix.com/static/share_zh.png?v=20261221" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="东南亚 6 国本地收款与电子钱包批量下发指南 — Aurellix Pay" />
+    <meta property="og:site_name" content="Aurellix Group · Aurellix Pay" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" id="tw-title" content="东南亚 6 国本地收款与电子钱包批量下发指南 | Aurellix Pay" />
+    <meta name="twitter:description" id="tw-desc" content="汇总新加坡（FAST）、印尼（BI-FAST 与 DANA/OVO/GoPay）、泰国（PromptPay 与 TrueMoney）、马来西亚（DuitNow 与 TNG）、越南（NAPAS 247 与 MoMo）及菲律宾（InstaPay 与 GCash）实操通道与限额。" />
+    <meta name="twitter:image" id="tw-image" content="https://rail.aurellix.com/static/share_zh.png?v=20261221" />
+
+    <!-- GEO:JSONLD:START -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://rail.aurellix.com/#organization",
+          "name": "Aurellix Group · Aurellix Pay",
+          "url": "https://rail.aurellix.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://rail.aurellix.com/static/brand_icon.png"
+          },
+          "email": "info@aurellix.com",
+          "sameAs": [
+            "https://www.aurellix.com/",
+            "https://t.me/cs_aurellix"
+          ],
+          "subOrganization": {
+            "@type": "Organization",
+            "name": "EMIDA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+            "alternateName": "EMIDA Sp. z o.o.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "ul. Mickiewicza 39A, lok. 3",
+              "postalCode": "86-300",
+              "addressLocality": "Grudziądz",
+              "addressCountry": "PL"
+            },
+            "identifier": [
+              {
+                "@type": "PropertyValue",
+                "propertyID": "Polish RDWW (VASP)",
+                "value": "RDWW-1395"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "KRS",
+                "value": "0001116042"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "NIP",
+                "value": "8762511559"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "REGON",
+                "value": "529159700"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://rail.aurellix.com/#website",
+          "name": "Aurellix Pay",
+          "url": "https://rail.aurellix.com/",
+          "inLanguage": [
+            "en",
+            "zh-CN"
+          ],
+          "publisher": {
+            "@id": "https://rail.aurellix.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://rail.aurellix.com/zh/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "走廊与指南",
+              "item": "https://rail.aurellix.com/zh/guides/index.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "东南亚 6 国本地收款与电子钱包批量下发指南",
+              "item": "https://rail.aurellix.com/zh/guides/southeast-asia-rails.html"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "东南亚 6 国本地收款与电子钱包批量下发指南",
+          "description": "汇总新加坡（FAST）、印尼（BI-FAST 与 DANA/OVO/GoPay）、泰国（PromptPay 与 TrueMoney）、马来西亚（DuitNow 与 TNG）、越南（NAPAS 247 与 MoMo）及菲律宾（InstaPay 与 GCash）实操通道与限额。",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21",
+          "inLanguage": "zh-CN",
+          "author": {
+            "@id": "https://rail.aurellix.com/#organization"
+          },
+          "publisher": {
+            "@id": "https://rail.aurellix.com/#organization"
+          },
+          "mainEntityOfPage": "https://rail.aurellix.com/zh/guides/southeast-asia-rails.html"
+        },
+        {
+          "@type": "FAQPage",
+          "inLanguage": "zh-CN",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "印尼支持哪些电子钱包批量下发？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "支持 DANA、OVO、GoPay、ShopeePay 与 LinkAja 共 5 种印尼电子钱包，实时到账，单笔上限 20,000,000 IDR。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "越南和菲律宾是否支持本地 VA 收款？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "支持。越南通过 NAPAS 247 / CITAD（当日 – T+1 工作日），菲律宾通过 InstaPay / PESONet（实时 – T+1 工作日）。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "新加坡元（SGD）本地付款在全球承兑和全球收付上有何区别？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "全球承兑渠道的 SGD 目前支持 SWIFT 收付款与本地收款（本地付款建设中）；全球收付（Global FX）渠道已支持 FAST 本地付款。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <!-- GEO:JSONLD:END -->
+
+    <link rel="icon" href="../../static/brand_icon.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../../static/v2.css">
+</head>
+<body class="bg-slate-50">
+    <!-- Grouped Dropdown Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="flex h-16 items-center gap-4">
+                <a href="../index.html" class="flex items-center gap-2.5 shrink-0" aria-label="Aurellix Pay Home">
+                    <img src="../../static/headerLogo.png" alt="Aurellix Pay" class="h-7 w-auto" />
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-5 xl:gap-7 ml-6 xl:ml-8" aria-label="Primary">
+                    <a href="../index.html" class="nav-link" data-i18n="nav_home">首页</a>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+                            <span data-i18n="nav_products">产品服务</span>
+                            <i class="fa-solid fa-chevron-down text-[0.65rem] opacity-60 nav-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div class="nav-popover">
+                            <a href="../fx.html#fx-va-matrix" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-sky-50 text-sky-600"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_collect">全球收款</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_collect_desc">22+ 国本地与全球收款账户</span>
+                                </span>
+                            </a>
+                            <a href="../fx.html#fx-wallets" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_payout">全球付款</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_payout_desc">33+ 币种本地清算与电子钱包</span>
+                                </span>
+                            </a>
+                            <a href="../otc.html" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-amber-50 text-amber-600"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_otc">换汇与承兑</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_otc_desc">19 币种零费率换汇与 26 国稳定币承兑</span>
+                                </span>
+                            </a>
+                            <a href="../index.html#acquiring" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-indigo-50 text-indigo-600"><i class="fa-solid fa-credit-card" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_acq">全球收单</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_acq_desc">94+ 国卡支付、本地钱包与稳定币收银台</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+                            <span data-i18n="nav_solutions">解决方案</span>
+                            <i class="fa-solid fa-chevron-down text-[0.65rem] opacity-60 nav-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div class="nav-popover">
+                            <a href="../fx.html#fx-b2b" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-blue-50 text-[#0052ff]"><i class="fa-solid fa-ship" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_b2b">B2B 外贸收付</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_b2b_desc">本币报价收款、实时换汇与供应商直付</span>
+                                </span>
+                            </a>
+                            <a href="../otc.html#solution" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-amber-50 text-amber-600"><i class="fa-solid fa-coins" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_otc">法币 ⇄ 稳定币清结算</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_otc_desc">机构级深度流动与 T+0 极速交割</span>
+                                </span>
+                            </a>
+                            <a href="../index.html#scenarios" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-purple-50 text-purple-600"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_ecom">跨境电商与泛娱出海</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_ecom_desc">电商归集、内嵌收银与全球分账下发</span>
+                                </span>
+                            </a>
+                            <a href="../index.html#rwa" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-gem" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_rwa">RWA 资产代币化</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_rwa_desc">美股、黄金与大宗资产全球清算通道</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="../coverage.html" class="nav-link" data-i18n="nav_coverage">全球覆盖</a>
+                    <a href="https://www.aurellix.com/?lang=zh" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="nav-link inline-flex items-center gap-1" data-i18n="nav_rwa">RWA 平台 <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] opacity-60" data-keep-icon="true" aria-hidden="true"></i></a>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+                            <span data-i18n="nav_resources">开发与生态</span>
+                            <i class="fa-solid fa-chevron-down text-[0.65rem] opacity-60 nav-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div class="nav-popover">
+                            <a href="https://docs.rail.aurellix.com/" data-api-link="true" target="_blank" rel="noopener noreferrer" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-slate-100 text-slate-700"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_api">API 接口文档</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_api_desc">Open API 文档与 Webhook 回调集成</span>
+                                </span>
+                            </a>
+                            <a href="https://demo.rail.aurellix.com" target="_blank" rel="noopener noreferrer" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-blue-50 text-[#0052ff]"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_demo">演示 Demo</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_demo_desc">交互式收银台在线演示环境</span>
+                                </span>
+                            </a>
+                            <a href="../compliance.html" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_partners">合规资质与清算生态</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_partners_desc">持牌监管体系与全球银行清算网络</span>
+                                </span>
+                            </a>
+                            <a href="../wallet.html" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-indigo-50 text-indigo-600"><i class="fa-solid fa-wallet" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_wallet">App 钱包</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_wallet_desc">多资产支付与 RWA 移动端钱包</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="flex-1"></div>
+
+                <div class="hidden lg:flex items-center gap-3">
+                    <div class="relative group">
+                        <button type="button" class="flex items-center gap-1.5 text-slate-600 hover:text-slate-900 text-xs font-bold px-2.5 py-2 rounded-lg hover:bg-slate-100/80 transition" aria-label="Switch language">
+                            <i class="fa-solid fa-globe text-slate-400" aria-hidden="true"></i>
+                            <span id="current-lang-label">中文</span>
+                            <i class="fa-solid fa-chevron-down text-[0.55rem] text-slate-400" aria-hidden="true"></i>
+                        </button>
+                        <div class="absolute right-0 top-full pt-2 w-28 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-150 z-50">
+                            <div class="bg-white rounded-xl shadow-xl border border-slate-100 p-1">
+                                <button type="button" class="lang-option w-full text-left px-3 py-2 text-xs font-bold rounded-lg hover:bg-slate-50 transition" data-lang="en" onclick="changeLang('en')">English</button>
+                                <button type="button" class="lang-option w-full text-left px-3 py-2 text-xs font-bold rounded-lg hover:bg-slate-50 transition" data-lang="zh" onclick="changeLang('zh')">简体中文</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="btn-contact px-4 py-2 rounded-xl text-xs inline-flex items-center gap-1.5" data-i18n="nav_contact">咨询顾问 <i class="fa-brands fa-telegram text-sm" data-keep-icon="true" aria-hidden="true"></i></a>
+                    <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5 rounded-xl text-xs tracking-wide" data-i18n="nav_portal">商户管理后台</a>
+                </div>
+
+                <button type="button" id="mobile-menu-btn" onclick="AurellixV2.toggleMobileMenu()" class="lg:hidden p-2 text-slate-700 hover:bg-slate-100 rounded-xl transition" aria-label="Toggle Menu" aria-expanded="false">
+                    <i id="menu-icon" class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="mobile-menu fixed inset-0 z-40 bg-white pt-20 px-6 pb-8 flex flex-col overflow-y-auto lg:hidden" aria-hidden="true">
+        <nav class="flex flex-col space-y-4 text-sm font-extrabold text-slate-800" aria-label="Mobile Primary">
+            <a href="../index.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_home">首页</a>
+            <div class="border-b border-slate-100 pb-3 space-y-2.5">
+                <div class="text-[0.65rem] uppercase tracking-widest text-slate-400 font-black" data-i18n="nav_products">产品服务</div>
+                <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                    <a href="../fx.html#fx-va-matrix" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_collect">全球收款</a>
+                    <a href="../fx.html#fx-wallets" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_payout">全球付款</a>
+                    <a href="../otc.html" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_otc">换汇与承兑</a>
+                    <a href="../index.html#acquiring" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_acq">全球收单</a>
+                </div>
+            </div>
+            <a href="../coverage.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_coverage">全球覆盖</a>
+            <a href="../compliance.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_compliance">合规与牌照核验</a>
+            <a href="../guides/index.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_guides">走廊与指南</a>
+            <a href="../glossary.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_glossary">跨境术语库</a>
+            <a href="../wallet.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_wallet">App 钱包</a>
+            <a href="https://www.aurellix.com/?lang=zh" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="border-b border-slate-100 pb-3 flex items-center justify-between" data-i18n="nav_rwa">RWA 平台 <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400" data-keep-icon="true" aria-hidden="true"></i></a>
+        </nav>
+        <div class="mt-6 pt-5 border-t border-slate-100 flex flex-col gap-3">
+            <div class="text-xs font-bold text-slate-500 text-center" data-i18n="mobile_lang_label">选择语言 / Language</div>
+            <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="changeLang('en'); AurellixV2.toggleMobileMenu(true);" class="py-2.5 rounded-xl border border-slate-200 text-xs font-bold">English</button>
+                <button type="button" onclick="changeLang('zh'); AurellixV2.toggleMobileMenu(true);" class="py-2.5 rounded-xl border border-slate-200 text-xs font-bold">简体中文</button>
+            </div>
+            <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="btn-primary py-3 rounded-xl text-center text-xs uppercase tracking-wider" data-i18n="nav_portal">商户管理后台</a>
+        </div>
+    </div>
+
+    <main class="pt-16">
+
+        <section class="hero-mesh py-14 lg:py-20 border-b border-slate-100">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <nav class="text-xs font-bold text-slate-500 mb-4 flex items-center gap-2" aria-label="Breadcrumb">
+                    <a href="../index.html" class="hover:text-[#0052ff]">首页</a>
+                    <span>/</span>
+                    <a href="index.html" class="hover:text-[#0052ff]">走廊与指南</a>
+                    <span>/</span>
+                    <span class="text-slate-800">东南亚走廊 · 6 大市场</span>
+                </nav>
+                <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#0052ff] text-xs font-extrabold uppercase tracking-wider mb-3">东南亚走廊 · 6 大市场</span>
+                <h1 class="text-3xl sm:text-4xl font-900 text-slate-900 tracking-tight leading-tight mb-4">东南亚 6 国本地收款与电子钱包批量下发指南</h1>
+                <p class="text-base text-slate-600 leading-relaxed mb-4">结构化梳理新加坡、印尼、泰国、马来西亚、越南与菲律宾 6 大核心市场的本地收款银行网络、到账时效、17 种主流移动电子钱包与单笔下发限额。</p>
+                <div class="text-xs text-slate-500 font-semibold">更新日期：2026-12-21 · 数据来源：Aurellix Pay 公开通道索引</div>
+            </div>
+        </section>
+
+        <section class="py-12 bg-white">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8 space-y-10">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h2 class="text-lg font-900 text-slate-900 mb-4">核心要点速览</h2>
+                    <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>6 国本地收款 VA：覆盖新加坡（FAST/MEPS+）、印尼（BI-FAST）、泰国（PromptPay）、马来西亚（DuitNow）、越南（NAPAS 247）及菲律宾（InstaPay/PESONet）。</span></li><li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>5 国 17 种电子钱包秒付：印尼 5 种、菲律宾 4 种、马来西亚 3 种、越南 3 种、泰国 2 种，适配 MCN 发薪、达人结算与小额高频供应链付款。</span></li><li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>实时换汇直连：SGD、IDR、THB、MYR、VND、PHP 全部纳入 19 币种 0 手续费实时换汇列表。</span></li><li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>贸易准入边界：新/印/泰/马/菲支持货物（02）、物流（22）与广告软件（23）；越南支持货物（02）与物流（22）。</span></li>
+                    </ul>
+                </div>
+
+                
+            <div>
+                <h2 class="text-xl sm:text-2xl font-900 text-slate-900 mb-4">东南亚 6 国收款网络与电子钱包对比表</h2>
+                <div tabindex="0" role="region" class="table-wrapper">
+                    <table>
+                        <thead><tr><th>国家 / 币种</th><th>本地 VA 清算网络</th><th>支持电子钱包下发</th><th>单笔钱包上限</th><th>VA 到账时效</th></tr></thead>
+                        <tbody><tr>
+        <td class="font-extrabold text-slate-900">新加坡 (SGD/USD)</td>
+        <td class="text-xs">FAST / GIRO / MEPS+ / SWIFT（新加坡本地银行）</td>
+        <td class="text-xs">银行 FAST / 电汇</td>
+        <td class="text-xs">—</td>
+        <td class="text-xs font-bold text-emerald-700">FAST 实时-当日</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">印度尼西亚 (IDR)</td>
+        <td class="text-xs">BI-FAST / LLG / RTGS（雅加达本地银行）</td>
+        <td class="text-xs">DANA, OVO, GoPay, ShopeePay, LinkAja</td>
+        <td class="text-xs">20,000,000 IDR</td>
+        <td class="text-xs font-bold text-emerald-700">实时 - T+1 工作日</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">泰国 (THB)</td>
+        <td class="text-xs">PromptPay / BAHTNET（曼谷本地银行）</td>
+        <td class="text-xs">TrueMoney Wallet, Rabbit LINE Pay</td>
+        <td class="text-xs">100,000 THB</td>
+        <td class="text-xs font-bold text-emerald-700">实时 - T+1 工作日</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">马来西亚 (MYR)</td>
+        <td class="text-xs">DuitNow / IBG / RENTAS（吉隆坡本地银行）</td>
+        <td class="text-xs">Touch 'n Go eWallet, GrabPay MY, Boost</td>
+        <td class="text-xs">5,000 MYR</td>
+        <td class="text-xs font-bold text-emerald-700">实时 - T+1 工作日</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">越南 (VND)</td>
+        <td class="text-xs">NAPAS 247 / CITAD（河内/胡志明本地银行）</td>
+        <td class="text-xs">MoMo, ZaloPay, ViettelPay</td>
+        <td class="text-xs">50,000,000 VND</td>
+        <td class="text-xs font-bold text-emerald-700">当日 - T+1 工作日</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">菲律宾 (PHP)</td>
+        <td class="text-xs">InstaPay / PESONet（马尼拉本地银行）</td>
+        <td class="text-xs">GCash, PayMaya (Maya), GrabPay, Coins.ph</td>
+        <td class="text-xs">50,000 PHP</td>
+        <td class="text-xs font-bold text-emerald-700">实时 - T+1 工作日</td>
+      </tr></tbody>
+                    </table>
+                </div>
+            </div>
+
+                <div class="p-5 rounded-2xl bg-blue-50/60 border border-blue-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="text-xs text-slate-700 leading-relaxed">
+                        所有通道均须完成企业 KYB 审核后按业务范围开通。实际费率与限额以商户后台展示为准。
+                    </div>
+                    <div class="flex gap-2.5 shrink-0">
+                        <a href="../coverage.html" class="btn-contact px-4 py-2 rounded-xl text-xs">查看覆盖全景图</a>
+                        <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2 rounded-xl text-xs">咨询开通</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="py-14 bg-white border-t border-slate-100">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <div class="text-center mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#0052ff] text-xs font-extrabold uppercase tracking-widest mb-2">常见问题</span>
+                    <h2 class="text-2xl sm:text-3xl font-900 text-slate-900 tracking-tight">本专题常见问题</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <details class="ax-accordion" open>
+                        <summary>
+                            <span>印尼支持哪些电子钱包批量下发？</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed">支持 DANA、OVO、GoPay、ShopeePay 与 LinkAja 共 5 种印尼电子钱包，实时到账，单笔上限 20,000,000 IDR。</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span>越南和菲律宾是否支持本地 VA 收款？</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed">支持。越南通过 NAPAS 247 / CITAD（当日 – T+1 工作日），菲律宾通过 InstaPay / PESONet（实时 – T+1 工作日）。</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span>新加坡元（SGD）本地付款在全球承兑和全球收付上有何区别？</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed">全球承兑渠道的 SGD 目前支持 SWIFT 收付款与本地收款（本地付款建设中）；全球收付（Global FX）渠道已支持 FAST 本地付款。</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-12 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <h2 class="text-base font-900 text-slate-900 mb-4">延伸阅读</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    
+                    <a href="local-va-vs-swift.html" class="bento-card p-4 rounded-xl block">
+                        <div class="text-[0.65rem] font-extrabold text-[#0052ff] mb-1">方案对比 · 收款网络</div>
+                        <div class="text-xs font-900 text-slate-900 leading-snug">22 国本地虚拟收款账户（VA）vs 传统 SWIFT 电汇</div>
+                    </a>
+                    <a href="fiat-stablecoin-settlement.html" class="bento-card p-4 rounded-xl block">
+                        <div class="text-[0.65rem] font-extrabold text-[#0052ff] mb-1">全球承兑 · 26 国法币</div>
+                        <div class="text-xs font-900 text-slate-900 leading-snug">企业级法币 ⇄ USDT/USDC 合规清结算与 KYT 白名单指南</div>
+                    </a>
+                    <a href="africa-emerging-rails.html" class="bento-card p-4 rounded-xl block">
+                        <div class="text-[0.65rem] font-extrabold text-[#0052ff] mb-1">非洲走廊 · 5 国 VA 与 3 国钱包</div>
+                        <div class="text-xs font-900 text-slate-900 leading-snug">非洲新兴市场 B2B 收款与移动钱包清算指南</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-br from-[#1e3a5f] via-[#1a2f4a] to-[#0f1f35] text-white">
+        <div class="max-w-7xl mx-auto px-6 pt-14 pb-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 mb-10">
+                <div class="md:col-span-5">
+                    <img src="../../static/logo.png" alt="Aurellix Pay" style="width: 126px; margin-bottom: 16px;" />
+                    <p class="text-white/70 text-[0.8rem] leading-relaxed max-w-xs mb-5" data-i18n="footer_desc">Aurellix 集团官方主站 · 统筹旗下 Aurellix Pay（全球收付及聚合收单）、全球承兑（26 国法币⇄稳定币清结算）与 RWA 实物资产代币化平台三大板块。</p>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <a href="../index.html" id="pay-site-link" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
+                            <i class="fa-solid fa-credit-card text-white/60 text-[0.65rem]" aria-hidden="true"></i>
+                            <span data-i18n="footer_pay_site">支付官网</span>
+                        </a>
+                        <a href="https://www.aurellix.com/?lang=zh" data-rwa-link="true" target="_blank" rel="noopener noreferrer" id="group-link" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
+                            <i class="fa-solid fa-gem text-white/60 text-[0.65rem]" aria-hidden="true"></i>
+                            <span data-i18n="footer_group">RWA 官网</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[0.5rem] text-white/50" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5" data-i18n="footer_product">集团业务矩阵</h4>
+                    <ul class="space-y-3 text-[0.82rem]">
+                        <li><a href="../index.html" class="text-white/80 hover:text-white transition" data-i18n="nav_home">首页</a></li>
+                        <li><a href="../fx.html" class="text-white/80 hover:text-white transition" data-i18n="nav_fx">全球收付</a></li>
+                        <li><a href="../otc.html" class="text-white/80 hover:text-white transition" data-i18n="nav_otc">全球承兑</a></li>
+                        <li><a href="../index.html#acquiring" class="text-white/80 hover:text-white transition" data-i18n="nav_acquiring">聚合收单</a></li>
+                        <li><a href="../coverage.html" class="text-white/80 hover:text-white transition" data-i18n="nav_coverage">全球覆盖</a></li>
+                        <li><a href="https://www.aurellix.com/?lang=zh" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_rwa">RWA 平台 <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5" data-i18n="footer_resources">开发与入口</h4>
+                    <ul class="space-y-3 text-[0.82rem]">
+                        <li><a href="https://docs.rail.aurellix.com/" data-api-link="true" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_api">API 接口文档 <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                        <li><a href="https://demo.rail.aurellix.com" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_demo">演示 Demo <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                        <li><a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition" data-i18n="nav_portal">商户管理后台</a></li>
+                        <li><a href="../wallet.html" class="text-white/80 hover:text-white transition" data-i18n="nav_wallet">App 钱包</a></li>
+                        <li><a href="../compliance.html" class="text-white/80 hover:text-white transition" data-i18n="nav_compliance">合规与牌照核验</a></li>
+                        <li><a href="../guides/index.html" class="text-white/80 hover:text-white transition" data-i18n="nav_guides">走廊与指南</a></li>
+                        <li><a href="../glossary.html" class="text-white/80 hover:text-white transition" data-i18n="nav_glossary">跨境术语库</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5" data-i18n="nav_contact">咨询顾问</h4>
+                    <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white/90 hover:text-white text-xs font-bold transition">
+                        <i class="fa-brands fa-telegram text-[#38bdf8] text-sm" aria-hidden="true"></i>
+                        <span>@cs_aurellix</span>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-6 flex flex-col items-center gap-3 text-center">
+                <p class="text-white/50 text-xs" data-i18n="copyright">© 2026 Aurellix Group · Aurellix Pay. 保留所有权利。</p>
+                <div class="flex items-center gap-4 text-xs">
+                    <a href="../privacy.html" class="text-white/60 hover:text-white transition" data-i18n="footer_privacy">隐私政策</a>
+                    <span class="text-white/25">|</span>
+                    <a href="../terms.html" class="text-white/60 hover:text-white transition" data-i18n="footer_terms">服务条款</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../static/v2-common.js"></script>
+    <script>
+        function changeLang(lang) {
+            AurellixV2.applyLang(lang, {}, {});
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+            changeLang('zh');
+            AurellixV2.initAccessibilityAndMotion();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Southeast Asia Local Collection &amp; E-Wallet Payout Guide | Aurellix Pay</title>
+    <meta name="description" content="Complete B2B payment rails guide across Singapore (FAST), Indonesia (BI-FAST &amp; DANA/OVO/GoPay), Thailand (PromptPay &amp; TrueMoney), Malaysia (DuitNow &amp; TNG), Vietnam (NAPAS 247 &amp; MoMo), and Philippines (InstaPay &amp; GCash)." />
+    <meta name="keywords" content="Southeast Asia B2B payments, Indonesia BI-FAST DANA, Philippines GCash Maya, Malaysia DuitNow, Vietnam NAPAS MoMo, Thailand PromptPay" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0052ff" />
+    <link rel="canonical" href="https://rail.aurellix.com/guides/southeast-asia-rails.html" />
+    <link rel="alternate" hreflang="en" href="https://rail.aurellix.com/guides/southeast-asia-rails.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://rail.aurellix.com/zh/guides/southeast-asia-rails.html" />
+    <link rel="alternate" hreflang="x-default" href="https://rail.aurellix.com/guides/southeast-asia-rails.html" />
+
+    <!-- Open Graph / Telegram / WhatsApp -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://rail.aurellix.com/guides/southeast-asia-rails.html" />
+    <meta property="og:locale" id="og-locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:title" id="og-title" content="Southeast Asia Local Collection &amp; E-Wallet Payout Guide | Aurellix Pay" />
+    <meta property="og:description" id="og-desc" content="Complete B2B payment rails guide across Singapore (FAST), Indonesia (BI-FAST &amp; DANA/OVO/GoPay), Thailand (PromptPay &amp; TrueMoney), Malaysia (DuitNow &amp; TNG), Vietnam (NAPAS 247 &amp; MoMo), and Philippines (InstaPay &amp; GCash)." />
+    <meta property="og:image" id="og-image" content="https://rail.aurellix.com/static/share_en.png?v=20261221" />
+    <meta property="og:image:secure_url" id="og-image-secure" content="https://rail.aurellix.com/static/share_en.png?v=20261221" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Southeast Asia Local Payment Rails &amp; E-Wallet Guide — Aurellix Pay" />
+    <meta property="og:site_name" content="Aurellix Group · Aurellix Pay" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" id="tw-title" content="Southeast Asia Local Collection &amp; E-Wallet Payout Guide | Aurellix Pay" />
+    <meta name="twitter:description" id="tw-desc" content="Complete B2B payment rails guide across Singapore (FAST), Indonesia (BI-FAST &amp; DANA/OVO/GoPay), Thailand (PromptPay &amp; TrueMoney), Malaysia (DuitNow &amp; TNG), Vietnam (NAPAS 247 &amp; MoMo), and Philippines (InstaPay &amp; GCash)." />
+    <meta name="twitter:image" id="tw-image" content="https://rail.aurellix.com/static/share_en.png?v=20261221" />
+
+    <!-- GEO:JSONLD:START -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://rail.aurellix.com/#organization",
+          "name": "Aurellix Group · Aurellix Pay",
+          "url": "https://rail.aurellix.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://rail.aurellix.com/static/brand_icon.png"
+          },
+          "email": "info@aurellix.com",
+          "sameAs": [
+            "https://www.aurellix.com/",
+            "https://t.me/cs_aurellix"
+          ],
+          "subOrganization": {
+            "@type": "Organization",
+            "name": "EMIDA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+            "alternateName": "EMIDA Sp. z o.o.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "ul. Mickiewicza 39A, lok. 3",
+              "postalCode": "86-300",
+              "addressLocality": "Grudziądz",
+              "addressCountry": "PL"
+            },
+            "identifier": [
+              {
+                "@type": "PropertyValue",
+                "propertyID": "Polish RDWW (VASP)",
+                "value": "RDWW-1395"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "KRS",
+                "value": "0001116042"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "NIP",
+                "value": "8762511559"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "REGON",
+                "value": "529159700"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://rail.aurellix.com/#website",
+          "name": "Aurellix Pay",
+          "url": "https://rail.aurellix.com/",
+          "inLanguage": [
+            "en",
+            "zh-CN"
+          ],
+          "publisher": {
+            "@id": "https://rail.aurellix.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://rail.aurellix.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://rail.aurellix.com/guides/index.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Southeast Asia Local Collection & E-Wallet Payout Guide",
+              "item": "https://rail.aurellix.com/guides/southeast-asia-rails.html"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Southeast Asia Local Collection & E-Wallet Payout Guide",
+          "description": "Complete B2B payment rails guide across Singapore (FAST), Indonesia (BI-FAST & DANA/OVO/GoPay), Thailand (PromptPay & TrueMoney), Malaysia (DuitNow & TNG), Vietnam (NAPAS 247 & MoMo), and Philippines (InstaPay & GCash).",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21",
+          "inLanguage": "en",
+          "author": {
+            "@id": "https://rail.aurellix.com/#organization"
+          },
+          "publisher": {
+            "@id": "https://rail.aurellix.com/#organization"
+          },
+          "mainEntityOfPage": "https://rail.aurellix.com/guides/southeast-asia-rails.html"
+        },
+        {
+          "@type": "FAQPage",
+          "inLanguage": "en",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which Indonesian e-wallets are supported for batch payout?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aurellix Pay supports 5 Indonesian mobile wallets: DANA, OVO, GoPay, ShopeePay, and LinkAja, settling in real time with a single-transaction cap of 20,000,000 IDR."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can businesses collect locally in Vietnam and the Philippines?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Vietnam supports local VA inflows via NAPAS 247 / CITAD (Same Day – T+1), and the Philippines supports InstaPay / PESONet (Instant – T+1)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are Singapore SGD local payouts live on Global Conversion?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "On Global Conversion, SGD SWIFT pay-in/payout and local VA pay-in are live, while local SGD payout via Conversion is marked Upcoming; on Global FX, FAST local payout is live."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <!-- GEO:JSONLD:END -->
+
+    <link rel="icon" href="../static/brand_icon.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../static/v2.css">
+    <link rel="stylesheet" href="../cw/cw.css">
+</head>
+<body class="bg-slate-50">
+    <!-- Grouped Dropdown Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="flex h-16 items-center gap-4">
+                <a href="../index.html" class="flex items-center gap-2.5 shrink-0" aria-label="Aurellix Pay Home">
+                    <img src="../static/headerLogo.png" alt="Aurellix Pay" class="h-7 w-auto" />
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-5 xl:gap-7 ml-6 xl:ml-8" aria-label="Primary">
+                    <a href="../index.html" class="nav-link" data-i18n="nav_home">Home</a>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+                            <span data-i18n="nav_products">Products</span>
+                            <i class="fa-solid fa-chevron-down text-[0.65rem] opacity-60 nav-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div class="nav-popover">
+                            <a href="../fx.html#fx-va-matrix" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-sky-50 text-sky-600"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_collect">Global Collection</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_collect_desc">22+ local &amp; global VA accounts</span>
+                                </span>
+                            </a>
+                            <a href="../fx.html#fx-wallets" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_payout">Global Payout</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_payout_desc">33+ local rails, SWIFT &amp; e-wallets</span>
+                                </span>
+                            </a>
+                            <a href="../otc.html" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-amber-50 text-amber-600"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_otc">FX &amp; Digital Conversion</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_otc_desc">0-fee FX &amp; 26-fiat USDT/USDC settlement</span>
+                                </span>
+                            </a>
+                            <a href="../index.html#acquiring" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-indigo-50 text-indigo-600"><i class="fa-solid fa-credit-card" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_prod_acq">Global Acquiring</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_prod_acq_desc">94+ countries cards, APMs &amp; crypto</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+                            <span data-i18n="nav_solutions">Solutions</span>
+                            <i class="fa-solid fa-chevron-down text-[0.65rem] opacity-60 nav-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div class="nav-popover">
+                            <a href="../fx.html#fx-b2b" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-blue-50 text-[#0052ff]"><i class="fa-solid fa-ship" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_b2b">B2B Foreign Trade</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_b2b_desc">Local-currency collect, FX &amp; supplier payout</span>
+                                </span>
+                            </a>
+                            <a href="../otc.html#solution" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-amber-50 text-amber-600"><i class="fa-solid fa-coins" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_otc">Fiat ⇄ Stablecoin Clearing</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_otc_desc">Fiat ⇄ Stablecoin T+0 treasury rails</span>
+                                </span>
+                            </a>
+                            <a href="../index.html#scenarios" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-purple-50 text-purple-600"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_ecom">E-Commerce &amp; Digital</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_ecom_desc">Marketplace, checkout &amp; global payouts</span>
+                                </span>
+                            </a>
+                            <a href="../index.html#rwa" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-gem" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_sol_rwa">RWA Tokenization</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_sol_rwa_desc">Real-world asset mint &amp; global settlement</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="../coverage.html" class="nav-link" data-i18n="nav_coverage">Coverage</a>
+                    <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="nav-link inline-flex items-center gap-1" data-i18n="nav_rwa">RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] opacity-60" data-keep-icon="true" aria-hidden="true"></i></a>
+
+                    <div class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+                            <span data-i18n="nav_resources">Resources</span>
+                            <i class="fa-solid fa-chevron-down text-[0.65rem] opacity-60 nav-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div class="nav-popover">
+                            <a href="https://docs.rail.aurellix.com/en/" data-api-link="true" target="_blank" rel="noopener noreferrer" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-slate-100 text-slate-700"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_api">API Docs</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_api_desc">REST APIs, SDKs &amp; Webhook reference</span>
+                                </span>
+                            </a>
+                            <a href="https://demo.rail.aurellix.com" target="_blank" rel="noopener noreferrer" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-blue-50 text-[#0052ff]"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_demo">Demo</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_demo_desc">Live institutional checkout sandbox</span>
+                                </span>
+                            </a>
+                            <a href="../compliance.html" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-emerald-50 text-emerald-600"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_partners">Compliance &amp; Ecosystem</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_partners_desc">Licensed rails &amp; global settlement network</span>
+                                </span>
+                            </a>
+                            <a href="../wallet.html" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-indigo-50 text-indigo-600"><i class="fa-solid fa-wallet" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_wallet">App Wallet</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_wallet_desc">Multi-asset payment &amp; RWA wallet app</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="flex-1"></div>
+
+                <div class="hidden lg:flex items-center gap-3">
+                    <div class="relative group">
+                        <button type="button" class="flex items-center gap-1.5 text-slate-600 hover:text-slate-900 text-xs font-bold px-2.5 py-2 rounded-lg hover:bg-slate-100/80 transition" aria-label="Switch language">
+                            <i class="fa-solid fa-globe text-slate-400" aria-hidden="true"></i>
+                            <span id="current-lang-label">EN</span>
+                            <i class="fa-solid fa-chevron-down text-[0.55rem] text-slate-400" aria-hidden="true"></i>
+                        </button>
+                        <div class="absolute right-0 top-full pt-2 w-28 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-150 z-50">
+                            <div class="bg-white rounded-xl shadow-xl border border-slate-100 p-1">
+                                <button type="button" class="lang-option w-full text-left px-3 py-2 text-xs font-bold rounded-lg hover:bg-slate-50 transition" data-lang="en" onclick="changeLang('en')">English</button>
+                                <button type="button" class="lang-option w-full text-left px-3 py-2 text-xs font-bold rounded-lg hover:bg-slate-50 transition" data-lang="zh" onclick="changeLang('zh')">简体中文</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="btn-contact px-4 py-2 rounded-xl text-xs inline-flex items-center gap-1.5" data-i18n="nav_contact">Contact <i class="fa-brands fa-telegram text-sm" data-keep-icon="true" aria-hidden="true"></i></a>
+                    <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5 rounded-xl text-xs tracking-wide" data-i18n="nav_portal">Merchant Portal</a>
+                </div>
+
+                <button type="button" id="mobile-menu-btn" onclick="AurellixV2.toggleMobileMenu()" class="lg:hidden p-2 text-slate-700 hover:bg-slate-100 rounded-xl transition" aria-label="Toggle Menu" aria-expanded="false">
+                    <i id="menu-icon" class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="mobile-menu fixed inset-0 z-40 bg-white pt-20 px-6 pb-8 flex flex-col overflow-y-auto lg:hidden" aria-hidden="true">
+        <nav class="flex flex-col space-y-4 text-sm font-extrabold text-slate-800" aria-label="Mobile Primary">
+            <a href="../index.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_home">Home</a>
+            <div class="border-b border-slate-100 pb-3 space-y-2.5">
+                <div class="text-[0.65rem] uppercase tracking-widest text-slate-400 font-black" data-i18n="nav_products">Products</div>
+                <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                    <a href="../fx.html#fx-va-matrix" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_collect">Global Collection</a>
+                    <a href="../fx.html#fx-wallets" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_payout">Global Payout</a>
+                    <a href="../otc.html" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_otc">FX &amp; Digital Conversion</a>
+                    <a href="../index.html#acquiring" onclick="AurellixV2.toggleMobileMenu(true)" class="p-2.5 rounded-xl bg-slate-50 text-slate-800" data-i18n="nav_prod_acq">Global Acquiring</a>
+                </div>
+            </div>
+            <a href="../coverage.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_coverage">Coverage</a>
+            <a href="../compliance.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_compliance">Compliance &amp; Licenses</a>
+            <a href="../guides/index.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_guides">Corridor Guides</a>
+            <a href="../glossary.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_glossary">Payment Glossary</a>
+            <a href="../wallet.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_wallet">App Wallet</a>
+            <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="border-b border-slate-100 pb-3 flex items-center justify-between" data-i18n="nav_rwa">RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400" data-keep-icon="true" aria-hidden="true"></i></a>
+        </nav>
+        <div class="mt-6 pt-5 border-t border-slate-100 flex flex-col gap-3">
+            <div class="text-xs font-bold text-slate-500 text-center" data-i18n="mobile_lang_label">Select Language</div>
+            <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="changeLang('en'); AurellixV2.toggleMobileMenu(true);" class="py-2.5 rounded-xl border border-slate-200 text-xs font-bold">English</button>
+                <button type="button" onclick="changeLang('zh'); AurellixV2.toggleMobileMenu(true);" class="py-2.5 rounded-xl border border-slate-200 text-xs font-bold">简体中文</button>
+            </div>
+            <a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="btn-primary py-3 rounded-xl text-center text-xs uppercase tracking-wider" data-i18n="nav_portal">Merchant Portal</a>
+        </div>
+    </div>
+
+    <main class="pt-16">
+
+        <section class="hero-mesh py-14 lg:py-20 border-b border-slate-100">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <nav class="text-xs font-bold text-slate-500 mb-4 flex items-center gap-2" aria-label="Breadcrumb">
+                    <a href="../index.html" class="hover:text-[#0052ff]">Home</a>
+                    <span>/</span>
+                    <a href="index.html" class="hover:text-[#0052ff]">Guides</a>
+                    <span>/</span>
+                    <span class="text-slate-800">SEA Corridor · 6 Markets</span>
+                </nav>
+                <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#0052ff] text-xs font-extrabold uppercase tracking-wider mb-3">SEA Corridor · 6 Markets</span>
+                <h1 class="text-3xl sm:text-4xl font-900 text-slate-900 tracking-tight leading-tight mb-4">Southeast Asia Local Collection &amp; E-Wallet Payout Guide</h1>
+                <p class="text-base text-slate-600 leading-relaxed mb-4">Structured comparison of domestic bank clearing rails, arrival SLAs, mobile e-wallets (17 wallets across 5 payout countries), and single-transaction limits across Singapore, Indonesia, Thailand, Malaysia, Vietnam, and the Philippines.</p>
+                <div class="text-xs text-slate-500 font-semibold">Updated: 2026-12-21 · Source: Aurellix Pay Public Rail Index</div>
+            </div>
+        </section>
+
+        <section class="py-12 bg-white">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8 space-y-10">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h2 class="text-lg font-900 text-slate-900 mb-4">Key Takeaways</h2>
+                    <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>6 Local VA Markets: SG (FAST/MEPS+), ID (BI-FAST), TH (PromptPay), MY (DuitNow), VN (NAPAS 247), and PH (InstaPay/PESONet) all support zero-fee opening.</span></li><li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>17 Mobile E-Wallets across 5 Countries: Indonesia (5 wallets), Philippines (4), Malaysia (3), Vietnam (3), and Thailand (2) for instant payroll and creator/supplier payouts.</span></li><li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>Real-Time FX Coverage: IDR, THB, MYR, VND, PHP, and SGD are all supported in Aurellix Pay’s 19-currency zero-fee live FX engine.</span></li><li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-[#0052ff] mt-1 shrink-0" aria-hidden="true"></i><span>B2B Trade Scope: SG/ID/TH/MY/PH support Goods (02), Logistics (22), and Ads/Tech (23); Vietnam supports Goods (02) and Logistics (22).</span></li>
+                    </ul>
+                </div>
+
+                
+            <div>
+                <h2 class="text-xl sm:text-2xl font-900 text-slate-900 mb-4">Southeast Asia 6-Market Rails &amp; E-Wallets</h2>
+                <div tabindex="0" role="region" class="table-wrapper">
+                    <table>
+                        <thead><tr><th>Market / Currency</th><th>Local VA Rail</th><th>E-Wallet Payouts</th><th>Wallet Limit</th><th>VA Arrival SLA</th></tr></thead>
+                        <tbody><tr>
+        <td class="font-extrabold text-slate-900">Singapore (SGD/USD)</td>
+        <td class="text-xs">FAST / GIRO / MEPS+ / SWIFT (Singapore Bank)</td>
+        <td class="text-xs">Bank FAST / Wire</td>
+        <td class="text-xs">—</td>
+        <td class="text-xs font-bold text-emerald-700">FAST Instant–Same Day</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">Indonesia (IDR)</td>
+        <td class="text-xs">BI-FAST / LLG / RTGS (Jakarta Local Bank)</td>
+        <td class="text-xs">DANA, OVO, GoPay, ShopeePay, LinkAja</td>
+        <td class="text-xs">20,000,000 IDR</td>
+        <td class="text-xs font-bold text-emerald-700">Instant – T+1</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">Thailand (THB)</td>
+        <td class="text-xs">PromptPay / BAHTNET (Bangkok Local Bank)</td>
+        <td class="text-xs">TrueMoney Wallet, Rabbit LINE Pay</td>
+        <td class="text-xs">100,000 THB</td>
+        <td class="text-xs font-bold text-emerald-700">Instant – T+1</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">Malaysia (MYR)</td>
+        <td class="text-xs">DuitNow / IBG / RENTAS (Kuala Lumpur)</td>
+        <td class="text-xs">Touch 'n Go eWallet, GrabPay MY, Boost</td>
+        <td class="text-xs">5,000 MYR</td>
+        <td class="text-xs font-bold text-emerald-700">Instant – T+1</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">Vietnam (VND)</td>
+        <td class="text-xs">NAPAS 247 / CITAD (Hanoi &amp; HCMC)</td>
+        <td class="text-xs">MoMo, ZaloPay, ViettelPay</td>
+        <td class="text-xs">50,000,000 VND</td>
+        <td class="text-xs font-bold text-emerald-700">Same Day – T+1</td>
+      </tr><tr>
+        <td class="font-extrabold text-slate-900">Philippines (PHP)</td>
+        <td class="text-xs">InstaPay / PESONet (Manila Local Bank)</td>
+        <td class="text-xs">GCash, PayMaya (Maya), GrabPay, Coins.ph</td>
+        <td class="text-xs">50,000 PHP</td>
+        <td class="text-xs font-bold text-emerald-700">Instant – T+1</td>
+      </tr></tbody>
+                    </table>
+                </div>
+            </div>
+
+                <div class="p-5 rounded-2xl bg-blue-50/60 border border-blue-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="text-xs text-slate-700 leading-relaxed">
+                        All corridors require corporate KYB verification. Final availability, limits, and pricing are confirmed in the Merchant Portal.
+                    </div>
+                    <div class="flex gap-2.5 shrink-0">
+                        <a href="../coverage.html" class="btn-contact px-4 py-2 rounded-xl text-xs">Open Coverage Map</a>
+                        <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2 rounded-xl text-xs">Contact Desk</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="py-14 bg-white border-t border-slate-100">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <div class="text-center mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#0052ff] text-xs font-extrabold uppercase tracking-widest mb-2">FAQ</span>
+                    <h2 class="text-2xl sm:text-3xl font-900 text-slate-900 tracking-tight">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-3">
+                    
+                    <details class="ax-accordion" open>
+                        <summary>
+                            <span>Which Indonesian e-wallets are supported for batch payout?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed">Aurellix Pay supports 5 Indonesian mobile wallets: DANA, OVO, GoPay, ShopeePay, and LinkAja, settling in real time with a single-transaction cap of 20,000,000 IDR.</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span>Can businesses collect locally in Vietnam and the Philippines?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed">Yes. Vietnam supports local VA inflows via NAPAS 247 / CITAD (Same Day – T+1), and the Philippines supports InstaPay / PESONet (Instant – T+1).</p>
+                        </div>
+                    </details>
+                    <details class="ax-accordion">
+                        <summary>
+                            <span>Are Singapore SGD local payouts live on Global Conversion?</span>
+                            <i class="fa-solid fa-chevron-down ax-acc-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="ax-accordion-body">
+                            <p class="text-sm text-slate-600 leading-relaxed">On Global Conversion, SGD SWIFT pay-in/payout and local VA pay-in are live, while local SGD payout via Conversion is marked Upcoming; on Global FX, FAST local payout is live.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-12 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8">
+                <h2 class="text-base font-900 text-slate-900 mb-4">Related Guides</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    
+                    <a href="local-va-vs-swift.html" class="bento-card p-4 rounded-xl block">
+                        <div class="text-[0.65rem] font-extrabold text-[#0052ff] mb-1">Comparison · Collection Rails</div>
+                        <div class="text-xs font-900 text-slate-900 leading-snug">Local Virtual Account (VA) vs SWIFT Wire</div>
+                    </a>
+                    <a href="fiat-stablecoin-settlement.html" class="bento-card p-4 rounded-xl block">
+                        <div class="text-[0.65rem] font-extrabold text-[#0052ff] mb-1">Global Conversion · 26 Fiats</div>
+                        <div class="text-xs font-900 text-slate-900 leading-snug">B2B Fiat ⇄ USDT/USDC Settlement &amp; KYT Compliance Guide</div>
+                    </a>
+                    <a href="africa-emerging-rails.html" class="bento-card p-4 rounded-xl block">
+                        <div class="text-[0.65rem] font-extrabold text-[#0052ff] mb-1">Africa Corridor · 5 VA + 3 Wallet Markets</div>
+                        <div class="text-xs font-900 text-slate-900 leading-snug">Africa Emerging Market B2B Collection &amp; Mobile Money Guide</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-br from-[#1e3a5f] via-[#1a2f4a] to-[#0f1f35] text-white">
+        <div class="max-w-7xl mx-auto px-6 pt-14 pb-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 mb-10">
+                <div class="md:col-span-5">
+                    <img src="../static/logo.png" alt="Aurellix Pay" style="width: 126px; margin-bottom: 16px;" />
+                    <p class="text-white/70 text-[0.8rem] leading-relaxed max-w-xs mb-5" data-i18n="footer_desc">Aurellix Group operates global treasury &amp; payment infrastructure spanning Pay (B2B collection, payout &amp; acquiring), Global Conversion (fiat ⇄ stablecoin clearing), and the RWA Platform.</p>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <a href="../index.html" id="pay-site-link" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
+                            <i class="fa-solid fa-credit-card text-white/60 text-[0.65rem]" aria-hidden="true"></i>
+                            <span data-i18n="footer_pay_site">Pay Website</span>
+                        </a>
+                        <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" id="group-link" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
+                            <i class="fa-solid fa-gem text-white/60 text-[0.65rem]" aria-hidden="true"></i>
+                            <span data-i18n="footer_group">RWA Website</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[0.5rem] text-white/50" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5" data-i18n="footer_product">Solutions</h4>
+                    <ul class="space-y-3 text-[0.82rem]">
+                        <li><a href="../index.html" class="text-white/80 hover:text-white transition" data-i18n="nav_home">Home</a></li>
+                        <li><a href="../fx.html" class="text-white/80 hover:text-white transition" data-i18n="nav_fx">Global FX</a></li>
+                        <li><a href="../otc.html" class="text-white/80 hover:text-white transition" data-i18n="nav_otc">Global Conversion</a></li>
+                        <li><a href="../index.html#acquiring" class="text-white/80 hover:text-white transition" data-i18n="nav_acquiring">Acquiring</a></li>
+                        <li><a href="../coverage.html" class="text-white/80 hover:text-white transition" data-i18n="nav_coverage">Coverage</a></li>
+                        <li><a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_rwa">RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5" data-i18n="footer_resources">Resources</h4>
+                    <ul class="space-y-3 text-[0.82rem]">
+                        <li><a href="https://docs.rail.aurellix.com/en/" data-api-link="true" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_api">API Docs <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                        <li><a href="https://demo.rail.aurellix.com" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_demo">Demo <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                        <li><a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition" data-i18n="nav_portal">Merchant Portal</a></li>
+                        <li><a href="../wallet.html" class="text-white/80 hover:text-white transition" data-i18n="nav_wallet">App Wallet</a></li>
+                        <li><a href="../compliance.html" class="text-white/80 hover:text-white transition" data-i18n="nav_compliance">Compliance &amp; Licenses</a></li>
+                        <li><a href="../guides/index.html" class="text-white/80 hover:text-white transition" data-i18n="nav_guides">Corridor Guides</a></li>
+                        <li><a href="../glossary.html" class="text-white/80 hover:text-white transition" data-i18n="nav_glossary">Payment Glossary</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="text-[0.68rem] uppercase tracking-[0.2em] font-black text-white/50 mb-5" data-i18n="nav_contact">Contact</h4>
+                    <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white/90 hover:text-white text-xs font-bold transition">
+                        <i class="fa-brands fa-telegram text-[#38bdf8] text-sm" aria-hidden="true"></i>
+                        <span>@cs_aurellix</span>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-6 flex flex-col items-center gap-3 text-center">
+                <p class="text-white/50 text-xs" data-i18n="copyright">© 2026 Aurellix Group · Aurellix Pay. All rights reserved.</p>
+                <div class="flex items-center gap-4 text-xs">
+                    <a href="../privacy.html" class="text-white/60 hover:text-white transition" data-i18n="footer_privacy">Privacy Policy</a>
+                    <span class="text-white/25">|</span>
+                    <a href="../terms.html" class="text-white/60 hover:text-white transition" data-i18n="footer_terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../static/v2-common.js"></script>
+    <script>
+        function changeLang(lang) {
+            AurellixV2.applyLang(lang, {}, {});
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+            changeLang('en');
+            AurellixV2.initAccessibilityAndMotion();
+        });
+    </script>
+    <script type="module" src="../cw/cw.js"></script>
+</body>
+</html>
