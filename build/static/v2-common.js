@@ -34,6 +34,8 @@ window.AurellixV2 = (function () {
       nav_demo_desc: 'Live institutional checkout sandbox',
       nav_wallet: 'App Wallet',
       nav_wallet_desc: 'Multi-asset payment & RWA wallet app',
+      nav_partner_program: 'Partner Program',
+      nav_partner_program_desc: 'Referral, API & co-brand partner rails',
       nav_guides: 'Corridor Guides',
       nav_glossary: 'Payment Glossary',
       nav_compliance: 'Compliance & Licenses',
@@ -91,6 +93,8 @@ window.AurellixV2 = (function () {
       nav_demo_desc: '交互式收银台在线演示环境',
       nav_wallet: 'App 钱包',
       nav_wallet_desc: '多资产支付与 RWA 移动端钱包',
+      nav_partner_program: '渠道与代理合作',
+      nav_partner_program_desc: '渠道引荐、API 集成与联合品牌合作',
       nav_guides: '走廊与指南',
       nav_glossary: '跨境术语库',
       nav_compliance: '合规与牌照核验',
@@ -365,6 +369,9 @@ window.AurellixV2 = (function () {
         } else if (page === 'compliance.html') {
           group = 'resources';
           subKey = subKey || 'nav_partners';
+        } else if (page === 'partners.html') {
+          group = 'resources';
+          subKey = subKey || 'nav_partner_program';
         } else if (page === 'glossary.html' || (location.pathname || '').toLowerCase().includes('/guides/')) {
           group = 'resources';
         } else if (page === 'privacy.html' || page === 'terms.html') {

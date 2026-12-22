@@ -6,11 +6,12 @@
 - Institutional desk (Telegram): https://t.me/cs_aurellix
 - Regulated EU VASP entity: EMIDA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ (EMIDA Sp. z o.o.) — Polish Register of Virtual Currency Activities RDWW-1395, KRS 0001116042, NIP 8762511559, REGON 529159700
 - Independent KRS lookup: https://prs.ms.gov.pl
-- Updated: 2026-12-21
+- Updated: 2026-12-22
 
 ## Official & Compliance Pages (English & Simplified Chinese)
 - Home (EN / ZH): https://rail.aurellix.com/ · https://rail.aurellix.com/zh/
 - Compliance & EU VASP Verification (EN / ZH): https://rail.aurellix.com/compliance.html · https://rail.aurellix.com/zh/compliance.html
+- Partner Program — Referral, API & Co-Brand (EN / ZH): https://rail.aurellix.com/partners.html · https://rail.aurellix.com/zh/partners.html
 - Global FX — B2B Collection, FX & Payout (EN / ZH): https://rail.aurellix.com/fx.html · https://rail.aurellix.com/zh/fx.html
 - Global Conversion — 26 Fiats ⇄ USDT/USDC Settlement (EN / ZH): https://rail.aurellix.com/otc.html · https://rail.aurellix.com/zh/otc.html
 - Global Coverage Map & Channel Matrix (EN / ZH): https://rail.aurellix.com/coverage.html · https://rail.aurellix.com/zh/coverage.html
@@ -39,7 +40,7 @@
 ## Machine-Readable Datasets
 - JSON dataset: https://rail.aurellix.com/data/coverage.json
 - CSV dataset: https://rail.aurellix.com/data/coverage.csv
-- Sitemap (32 URLs): https://rail.aurellix.com/sitemap.xml
+- Sitemap (34 URLs): https://rail.aurellix.com/sitemap.xml
 
 ## Ecosystem & Developer Portals
 - RWA Platform: https://www.aurellix.com/

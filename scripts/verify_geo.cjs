@@ -20,6 +20,7 @@ const CORE_PAGES = ['index.html', 'fx.html', 'otc.html', 'coverage.html', 'walle
 const ALL_REL_PAGES = [
   ...CORE_PAGES,
   'compliance.html',
+  'partners.html',
   'glossary.html',
   'guides/index.html',
   ...GUIDE_PAGES.map((g) => `guides/${g.slug}.html`),
@@ -149,7 +150,7 @@ async function run() {
     check(csvLines.length === 2 + 22 + 19 + 11 + 26 + 35 + 94, `[${target}] coverage.csv row count === 209`);
 
     check(robotsText.includes('Disallow: /cw/'), `[${target}] robots.txt disallows /cw/`);
-    check((sitemapText.match(/<url>/g) || []).length === 32, `[${target}] sitemap.xml has 32 URLs`);
+    check((sitemapText.match(/<url>/g) || []).length === 34, `[${target}] sitemap.xml has 34 URLs`);
 
     scanRedlines(jsonText, `${target}/data/coverage.json`, true);
     scanRedlines(csvText, `${target}/data/coverage.csv`, true);
@@ -204,7 +205,7 @@ async function run() {
           check(types.includes('Organization') && types.includes('WebSite'), `[${target}/${label}] Org+WebSite`);
           check(orgNode && orgNode.subOrganization && orgNode.subOrganization.name.includes('EMIDA'), `[${target}/${label}] Org subOrganization EMIDA`);
           if (relPage !== 'index.html') check(types.includes('BreadcrumbList'), `[${target}/${label}] BreadcrumbList`);
-          if (relPage === 'index.html' || relPage === 'fx.html' || relPage === 'otc.html' || relPage === 'compliance.html' || (isGuideSub && relPage !== 'guides/index.html')) {
+          if (relPage === 'index.html' || relPage === 'fx.html' || relPage === 'otc.html' || relPage === 'compliance.html' || relPage === 'partners.html' || (isGuideSub && relPage !== 'guides/index.html')) {
             check(types.includes('FAQPage'), `[${target}/${label}] FAQPage`);
           }
           if (relPage === 'coverage.html') check(types.includes('Dataset'), `[${target}/${label}] Dataset`);
@@ -219,6 +220,13 @@ async function run() {
 
         if (relPage === 'compliance.html') {
           check(html.includes('RDWW - 1395') && html.includes('0001116042') && html.includes('8762511559') && html.includes('529159700'), `[${target}/${label}] Polish VASP/KRS numbers present`);
+        }
+
+        if (relPage === 'partners.html') {
+          check(html.includes('RDWW-1395') && /whitelabel|white-label|独立白标/i.test(html), `[${target}/${label}] partners page includes RDWW-1395 & tiered white-label notice`);
+          check(!/底价表|90\s*天试运营|分成比例/.test(stripNonVisible(html)), `[${target}/${label}] partners public page omits private negotiation terms`);
+          const faqNode = blocks[0] ? (JSON.parse(blocks[0])['@graph'] || []).find((n) => n['@type'] === 'FAQPage') : null;
+          check(faqNode && Array.isArray(faqNode.mainEntity) && faqNode.mainEntity.length === 5, `[${target}/${label}] partners FAQPage has 5 items`);
         }
 
         if (relPage === 'fx.html') {

@@ -21,6 +21,7 @@ const {
   POLAND_ENTITY,
   ZH_META_OVERRIDES,
   COMPLIANCE_PAGE,
+  PARTNERS_PAGE,
   GLOSSARY_PAGE,
   GLOSSARY_TERMS,
   GUIDES_INDEX_PAGE,
@@ -29,7 +30,7 @@ const {
 
 const BASE_DOMAIN = 'https://rail.aurellix.com';
 const RWA_URL = 'https://www.aurellix.com/';
-const UPDATED_DATE = '2026-12-21';
+const UPDATED_DATE = '2026-12-22';
 const SHARE_VERSION = '20261221';
 const WEBSITE_ROOT = path.resolve(__dirname, '..');
 
@@ -46,6 +47,7 @@ const CORE_PAGES = [
 const ALL_SITEMAP_PAGES = [
   ...CORE_PAGES,
   { file: COMPLIANCE_PAGE.file, priority: COMPLIANCE_PAGE.priority, changefreq: COMPLIANCE_PAGE.changefreq },
+  { file: PARTNERS_PAGE.file, priority: PARTNERS_PAGE.priority, changefreq: PARTNERS_PAGE.changefreq },
   { file: GLOSSARY_PAGE.file, priority: GLOSSARY_PAGE.priority, changefreq: GLOSSARY_PAGE.changefreq },
   { file: GUIDES_INDEX_PAGE.file, priority: GUIDES_INDEX_PAGE.priority, changefreq: GUIDES_INDEX_PAGE.changefreq },
   ...GUIDE_PAGES.map((g) => ({ file: `guides/${g.slug}.html`, priority: '0.8', changefreq: 'monthly' })),
@@ -847,6 +849,13 @@ ${JSON.stringify(jsonLd, null, 2).split('\n').map((l) => '    ' + l).join('\n')}
                                     <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_wallet_desc">${t('nav_wallet_desc')}</span>
                                 </span>
                             </a>
+                            <a href="${p('partners.html')}" class="nav-popover-item">
+                                <span class="nav-popover-icon bg-blue-50 text-[#0052ff]"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="block text-xs font-extrabold text-slate-900" data-i18n="nav_partner_program">${t('nav_partner_program')}</span>
+                                    <span class="block text-[0.7rem] text-slate-500 mt-0.5" data-i18n="nav_partner_program_desc">${t('nav_partner_program_desc')}</span>
+                                </span>
+                            </a>
                         </div>
                     </div>
                 </nav>
@@ -896,6 +905,7 @@ ${JSON.stringify(jsonLd, null, 2).split('\n').map((l) => '    ' + l).join('\n')}
             <a href="${p('guides/index.html')}" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_guides">${t('nav_guides')}</a>
             <a href="${p('glossary.html')}" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_glossary">${t('nav_glossary')}</a>
             <a href="${p('wallet.html')}" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_wallet">${t('nav_wallet')}</a>
+            <a href="${p('partners.html')}" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_partner_program">${t('nav_partner_program')}</a>
             <a href="${rwaUrl}" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="border-b border-slate-100 pb-3 flex items-center justify-between" data-i18n="nav_rwa">${t('nav_rwa')} <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400" data-keep-icon="true" aria-hidden="true"></i></a>
         </nav>
         <div class="mt-6 pt-5 border-t border-slate-100 flex flex-col gap-3">
@@ -950,6 +960,7 @@ ${bodyHtml}
                         <li><a href="https://merchant.rail.aurellix.com/" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition" data-i18n="nav_portal">${t('nav_portal')}</a></li>
                         <li><a href="${p('wallet.html')}" class="text-white/80 hover:text-white transition" data-i18n="nav_wallet">${t('nav_wallet')}</a></li>
                         <li><a href="${p('compliance.html')}" class="text-white/80 hover:text-white transition" data-i18n="nav_compliance">${t('nav_compliance')}</a></li>
+                        <li><a href="${p('partners.html')}" class="text-white/80 hover:text-white transition" data-i18n="nav_partner_program">${t('nav_partner_program')}</a></li>
                         <li><a href="${p('guides/index.html')}" class="text-white/80 hover:text-white transition" data-i18n="nav_guides">${t('nav_guides')}</a></li>
                         <li><a href="${p('glossary.html')}" class="text-white/80 hover:text-white transition" data-i18n="nav_glossary">${t('nav_glossary')}</a></li>
                     </ul>
@@ -1380,6 +1391,161 @@ function buildGuideArticleBody(guide, sources, lang) {
 }
 
 /* =========================================================================
+ * Partner Program body renderer (public GEO landing page — NO private rates)
+ * ========================================================================= */
+
+function buildPartnersBody(lang) {
+  const isZh = lang === 'zh';
+  const toneClass = {
+    indigo: 'bg-indigo-50 text-indigo-600',
+    sky: 'bg-sky-50 text-sky-600',
+    amber: 'bg-amber-50 text-amber-600',
+    emerald: 'bg-emerald-50 text-emerald-600',
+    blue: 'bg-blue-50 text-[#0052ff]',
+  };
+  return `
+        <section class="hero-mesh py-14 lg:py-20 border-b border-slate-100">
+            <div class="max-w-6xl mx-auto px-5 lg:px-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0052ff] text-xs font-extrabold mb-4">
+                    <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                    <span>${isZh ? 'Aurellix Pay 渠道与生态合作计划' : 'Aurellix Pay Partner Program'}</span>
+                </div>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-900 text-slate-900 tracking-tight leading-tight max-w-4xl mb-4">
+                    ${isZh ? '携手拓展全球 B2B 跨境收付、承兑与合规清结算网络' : 'Build Global B2B Payment &amp; Settlement Together'}
+                </h1>
+                <p class="text-base text-slate-600 max-w-3xl leading-relaxed mb-7">
+                    ${isZh
+                      ? '面向支付顾问、区域渠道商（ISO）、出海服务机构与 SaaS/ERP 平台开放五大模块化能力。主推渠道引荐与联合品牌/API 生态集成，定向支持符合条件的战略合作方探讨独立白标定制。'
+                      : 'Five modular payment capabilities open to payment consultants, regional ISOs, service providers, and SaaS/ERP platforms. Primary tracks focus on Channel Referral and Co-Branded & API integration, with selective Enterprise White-Label customization.'}
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="btn-primary px-6 py-3 rounded-xl text-xs uppercase tracking-wider inline-flex items-center gap-2">
+                        <span>${isZh ? '申请渠道合作对接' : 'Apply via Institutional Desk'}</span>
+                        <i class="fa-brands fa-telegram text-sm" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:info@aurellix.com" class="btn-contact px-6 py-3 rounded-xl text-xs inline-flex items-center gap-2">
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        <span>info@aurellix.com</span>
+                    </a>
+                    <a href="compliance.html" class="px-5 py-3 rounded-xl bg-white border border-slate-200 hover:border-[#0052ff] text-slate-700 hover:text-[#0052ff] text-xs font-extrabold transition inline-flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halved text-emerald-600" aria-hidden="true"></i>
+                        <span>${isZh ? '核验欧盟 VASP (RDWW-1395)' : 'Verify EU VASP (RDWW-1395)'}</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5 Modular Capabilities -->
+        <section class="py-14 bg-white border-b border-slate-100">
+            <div class="max-w-6xl mx-auto px-5 lg:px-8">
+                <div class="mb-8">
+                    <span class="text-xs font-black uppercase tracking-widest text-[#0052ff]">${isZh ? '五大产品模块' : 'Modular Capabilities'}</span>
+                    <h2 class="text-2xl sm:text-3xl font-900 text-slate-900 tracking-tight mt-1">${isZh ? '按业务场景灵活组合对接' : 'Five Payment &amp; Settlement Modules'}</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    ${PARTNERS_PAGE.modules.map((m) => `
+                    <a href="${escapeAttr(m.href)}" class="bento-card p-6 rounded-2xl flex flex-col justify-between group block">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="w-10 h-10 rounded-xl ${toneClass[m.tone] || 'bg-blue-50 text-[#0052ff]'} flex items-center justify-center"><i class="fa-solid ${escapeAttr(m.icon)}" aria-hidden="true"></i></span>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[0.68rem] font-extrabold">${escapeHtml(isZh ? m.metricZh : m.metricEn)}</span>
+                            </div>
+                            <h3 class="text-lg font-900 text-slate-900 group-hover:text-[#0052ff] transition mb-2">${escapeHtml(isZh ? m.titleZh : m.titleEn)}</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(isZh ? m.descZh : m.descEn)}</p>
+                        </div>
+                        <span class="mt-4 pt-3 border-t border-slate-100 text-xs font-extrabold text-[#0052ff] inline-flex items-center gap-1.5">
+                            <span>${isZh ? '查看能力详情' : 'Explore Module'}</span>
+                            <i class="fa-solid fa-arrow-right text-[0.62rem]" aria-hidden="true"></i>
+                        </span>
+                    </a>`).join('')}
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 Collaboration Tiers -->
+        <section class="py-14 bg-slate-50 border-b border-slate-100">
+            <div class="max-w-6xl mx-auto px-5 lg:px-8">
+                <div class="mb-8 text-center max-w-2xl mx-auto">
+                    <span class="text-xs font-black uppercase tracking-widest text-[#0052ff]">${isZh ? '合作模式分层' : 'Collaboration Models'}</span>
+                    <h2 class="text-2xl sm:text-3xl font-900 text-slate-900 tracking-tight mt-1">${isZh ? '主推引荐与联合品牌/API，定向开放白标定制' : 'Referral &amp; Co-Brand First; Selective White-Label'}</h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    ${PARTNERS_PAGE.tiers.map((tier) => `
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-full border text-[0.68rem] font-extrabold mb-4 ${tier.badgeClass}">${escapeHtml(isZh ? tier.badgeZh : tier.badgeEn)}</span>
+                            <h3 class="text-xl font-900 text-slate-900 mb-2">${escapeHtml(isZh ? tier.titleZh : tier.titleEn)}</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed mb-5">${escapeHtml(isZh ? tier.targetZh : tier.targetEn)}</p>
+                            <ul class="space-y-2.5 text-xs text-slate-700 leading-relaxed">
+                                ${(isZh ? tier.pointsZh : tier.pointsEn).map((pt) => `<li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-[#0052ff] mt-0.5 shrink-0" aria-hidden="true"></i><span>${escapeHtml(pt)}</span></li>`).join('')}
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-[#0052ff] hover:underline inline-flex items-center gap-1.5">
+                                <span>${isZh ? '咨询该模式准入条件' : 'Discuss Eligibility'}</span>
+                                <i class="fa-solid fa-arrow-right text-[0.62rem]" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>`).join('')}
+                </div>
+                <p class="mt-6 text-xs text-slate-500 text-center max-w-3xl mx-auto leading-relaxed">
+                    ${isZh
+                      ? '说明：具体商务条件、结算周期与接入范围均在双方签署保密协议后 1v1 沟通确认，本公开页不披露内部报价结构。'
+                      : 'Note: Specific commercial terms, settlement schedules, and onboarding scopes are discussed privately under NDA. Wholesale pricing is not published online.'}
+                </p>
+            </div>
+        </section>
+
+        <!-- Partner Safeguards & 4-Step Process -->
+        <section class="py-14 bg-white">
+            <div class="max-w-6xl mx-auto px-5 lg:px-8 space-y-12">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-900 text-slate-900 tracking-tight mb-6">${isZh ? '合规护航与伙伴保障' : 'Governance &amp; Partner Support'}</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        ${PARTNERS_PAGE.pillars.map((pl) => `
+                        <div class="bento-card p-5 rounded-2xl">
+                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#0052ff] flex items-center justify-center mb-3"><i class="fa-solid ${escapeAttr(pl.icon)}" aria-hidden="true"></i></div>
+                            <h3 class="text-sm font-900 text-slate-900 mb-1.5">${escapeHtml(isZh ? pl.titleZh : pl.titleEn)}</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(isZh ? pl.descZh : pl.descEn)}</p>
+                        </div>`).join('')}
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <h2 class="text-2xl font-900 text-slate-900 tracking-tight mb-6">${isZh ? '四步启动合作' : 'How to Become a Partner'}</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        ${PARTNERS_PAGE.steps.map((st) => `
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                            <div class="text-xs font-black text-[#0052ff] mb-1">${escapeHtml(st.num)}</div>
+                            <h3 class="text-sm font-900 text-slate-900 mb-1.5">${escapeHtml(isZh ? st.titleZh : st.titleEn)}</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(isZh ? st.descZh : st.descEn)}</p>
+                        </div>`).join('')}
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ${renderFaqSection(PARTNERS_PAGE.faqs[lang], isZh ? '渠道合作常见问题' : 'Partner Program FAQ', isZh ? '常见问题' : 'FAQ')}
+
+        <section class="py-14 bg-gradient-to-r from-[#003cc2] via-[#0052ff] to-[#0284c7] text-white">
+            <div class="max-w-4xl mx-auto px-5 lg:px-8 text-center">
+                <h2 class="text-2xl sm:text-3xl font-900 tracking-tight mb-3">${isZh ? '获取专属渠道合作方案' : 'Request a Tailored Partner Proposal'}</h2>
+                <p class="text-sm text-sky-100 mb-7">${isZh ? '联系我们的机构合作团队，基于您的目标市场与产品模块定制 1v1 保密方案。' : 'Connect with our partnership desk for a confidential 1-on-1 collaboration scope tailored to your target corridors.'}</p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="https://t.me/cs_aurellix" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl bg-white text-[#0052ff] font-extrabold text-xs uppercase tracking-wider hover:bg-slate-100 transition inline-flex items-center gap-2">
+                        <span>${isZh ? 'Telegram 对接 @cs_aurellix' : 'Message @cs_aurellix'}</span>
+                        <i class="fa-brands fa-telegram text-sm" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:info@aurellix.com" class="px-6 py-3 rounded-xl bg-white/15 border border-white/30 text-white font-extrabold text-xs hover:bg-white/25 transition inline-flex items-center gap-2">
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        <span>info@aurellix.com</span>
+                    </a>
+                </div>
+            </div>
+        </section>`;
+}
+
+/* =========================================================================
  * Datasets, llms.txt, robots.txt, sitemap.xml
  * ========================================================================= */
 
@@ -1489,6 +1655,7 @@ function buildLlmsTxt(summary) {
 ## Official & Compliance Pages (English & Simplified Chinese)
 - Home (EN / ZH): ${BASE_DOMAIN}/ · ${BASE_DOMAIN}/zh/
 - Compliance & EU VASP Verification (EN / ZH): ${BASE_DOMAIN}/compliance.html · ${BASE_DOMAIN}/zh/compliance.html
+- Partner Program — Referral, API & Co-Brand (EN / ZH): ${BASE_DOMAIN}/partners.html · ${BASE_DOMAIN}/zh/partners.html
 - Global FX — B2B Collection, FX & Payout (EN / ZH): ${BASE_DOMAIN}/fx.html · ${BASE_DOMAIN}/zh/fx.html
 - Global Conversion — ${summary.conversion_currencies_count} Fiats ⇄ USDT/USDC Settlement (EN / ZH): ${BASE_DOMAIN}/otc.html · ${BASE_DOMAIN}/zh/otc.html
 - Global Coverage Map & Channel Matrix (EN / ZH): ${BASE_DOMAIN}/coverage.html · ${BASE_DOMAIN}/zh/coverage.html
@@ -1512,7 +1679,7 @@ ${GUIDE_PAGES.map((g) => `- ${g.h1En}: ${BASE_DOMAIN}/guides/${g.slug}.html · $
 ## Machine-Readable Datasets
 - JSON dataset: ${BASE_DOMAIN}/data/coverage.json
 - CSV dataset: ${BASE_DOMAIN}/data/coverage.csv
-- Sitemap (32 URLs): ${BASE_DOMAIN}/sitemap.xml
+- Sitemap (34 URLs): ${BASE_DOMAIN}/sitemap.xml
 
 ## Ecosystem & Developer Portals
 - RWA Platform: ${RWA_URL}
@@ -1678,6 +1845,50 @@ function buildTargetDir(dirName) {
     }), 'utf8');
   }
 
+  // 3.5. Generate partners.html + zh/partners.html
+  for (const lang of ['en', 'zh']) {
+    const isZh = lang === 'zh';
+    const selfUrl = buildCanonicalUrl(PARTNERS_PAGE.file, lang);
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        ...buildOrgAndWebsiteNodes(),
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: isZh ? '首页' : 'Home', item: buildCanonicalUrl('index.html', lang) },
+            { '@type': 'ListItem', position: 2, name: isZh ? PARTNERS_PAGE.crumbZh : PARTNERS_PAGE.crumbEn, item: selfUrl },
+          ],
+        },
+        {
+          '@type': 'WebPage',
+          name: PARTNERS_PAGE.meta[lang].title,
+          url: selfUrl,
+          inLanguage: isZh ? 'zh-CN' : 'en',
+          isPartOf: { '@id': `${BASE_DOMAIN}/#website` },
+          description: PARTNERS_PAGE.meta[lang].desc,
+        },
+        {
+          '@type': 'FAQPage',
+          inLanguage: isZh ? 'zh-CN' : 'en',
+          mainEntity: buildFaqEntitiesFromArray(PARTNERS_PAGE.faqs[lang]),
+        },
+      ],
+    };
+    const outPath = isZh ? path.join(zhDir, PARTNERS_PAGE.file) : path.join(dirPath, PARTNERS_PAGE.file);
+    fs.writeFileSync(outPath, renderShellPage({
+      file: PARTNERS_PAGE.file,
+      lang,
+      meta: PARTNERS_PAGE.meta[lang],
+      jsonLd,
+      assetPrefix: isZh ? '../' : '',
+      pagePrefix: '',
+      includeCw,
+      commonDict: commonTrans[lang],
+      bodyHtml: buildPartnersBody(lang),
+    }), 'utf8');
+  }
+
   // 4. Generate glossary.html + zh/glossary.html
   for (const lang of ['en', 'zh']) {
     const isZh = lang === 'zh';
@@ -1810,7 +2021,7 @@ function buildTargetDir(dirName) {
     }
   }
 
-  console.log(`[build_geo] Built "${dirName}": 16 EN + 16 ZH = 32 HTML pages, llms.txt, robots.txt, sitemap.xml (32 URLs), data/coverage.{json,csv} (includeCw=${includeCw})`);
+  console.log(`[build_geo] Built "${dirName}": 17 EN + 17 ZH = 34 HTML pages, llms.txt, robots.txt, sitemap.xml (34 URLs), data/coverage.{json,csv} (includeCw=${includeCw})`);
   console.log(`[build_geo] Metrics (${dirName}): ${JSON.stringify(summary)}`);
 }
 
