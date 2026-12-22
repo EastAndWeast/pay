@@ -29,7 +29,7 @@ const {
 } = require('./geo_pages_data.cjs');
 
 const BASE_DOMAIN = 'https://rail.aurellix.com';
-const RWA_URL = 'https://www.aurellix.com/';
+const RWA_URL = 'https://rwa.aurellix.com/';
 const UPDATED_DATE = '2026-12-22';
 const SHARE_VERSION = '20261221';
 const WEBSITE_ROOT = path.resolve(__dirname, '..');
@@ -423,7 +423,7 @@ function buildOrgAndWebsiteNodes() {
       url: `${BASE_DOMAIN}/`,
       logo: { '@type': 'ImageObject', url: `${BASE_DOMAIN}/static/brand_icon.png` },
       email: 'info@aurellix.com',
-      sameAs: [RWA_URL, 'https://t.me/cs_aurellix'],
+      sameAs: ['https://www.aurellix.com/', RWA_URL, 'https://t.me/cs_aurellix'],
       subOrganization: {
         '@type': 'Organization',
         name: POLAND_ENTITY.legalName,
@@ -595,7 +595,7 @@ function injectJsonLd(html, jsonLdObj) {
 
 function rewriteExternalLinksForLang(html, lang) {
   const docsUrl = lang === 'zh' ? 'https://docs.rail.aurellix.com/' : 'https://docs.rail.aurellix.com/en/';
-  const rwaUrl = lang === 'zh' ? `${RWA_URL}?lang=zh` : RWA_URL;
+  const rwaUrl = lang === 'zh' ? `${RWA_URL}?lang=zh` : `${RWA_URL}?lang=en`;
   return html.replace(/<a\b[^>]*>/gi, (tag) => {
     if (/\bdata-i18n="nav_api"/.test(tag) || /\bdata-api-link="true"/.test(tag)) {
       return tag.replace(/\bhref="[^"]*"/, `href="${docsUrl}"`);
@@ -668,7 +668,7 @@ function renderShellPage({ file, lang, meta, jsonLd, assetPrefix, pagePrefix, in
   const selfCanon = isZh ? zhCanon : enCanon;
   const shareImg = `${BASE_DOMAIN}/static/${isZh ? 'share_zh.png' : 'share_en.png'}?v=${SHARE_VERSION}`;
   const docsUrl = isZh ? 'https://docs.rail.aurellix.com/' : 'https://docs.rail.aurellix.com/en/';
-  const rwaUrl = isZh ? `${RWA_URL}?lang=zh` : RWA_URL;
+  const rwaUrl = isZh ? `${RWA_URL}?lang=zh` : `${RWA_URL}?lang=en`;
   const p = (rel) => `${pagePrefix}${rel}`;
   const a = (rel) => `${assetPrefix}${rel}`;
   const t = (k) => escapeHtml(commonDict[k] || k);

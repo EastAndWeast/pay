@@ -51,6 +51,7 @@
           "email": "info@aurellix.com",
           "sameAs": [
             "https://www.aurellix.com/",
+            "https://rwa.aurellix.com/",
             "https://t.me/cs_aurellix"
           ],
           "subOrganization": {
@@ -143,6 +144,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="static/v2.css">
+    <link rel="stylesheet" href="cw/cw.css">
 </head>
 <body>
 
@@ -233,7 +235,7 @@
 
                     <a href="coverage.html" class="nav-link" data-i18n="nav_coverage">Coverage</a>
 
-                    <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="nav-link inline-flex items-center gap-1">
+                    <a href="https://rwa.aurellix.com/?lang=en" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="nav-link inline-flex items-center gap-1">
                         <span data-i18n="nav_rwa">RWA Platform</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-[0.6rem] opacity-55" aria-hidden="true"></i>
                     </a>
@@ -335,7 +337,7 @@
             </div>
 
             <a href="coverage.html" onclick="AurellixV2.toggleMobileMenu(true)" class="border-b border-slate-100 pb-3" data-i18n="nav_coverage">Coverage</a>
-            <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" onclick="AurellixV2.toggleMobileMenu(true)" class="flex items-center gap-2 border-b border-slate-100 pb-3">
+            <a href="https://rwa.aurellix.com/?lang=en" data-rwa-link="true" target="_blank" rel="noopener noreferrer" onclick="AurellixV2.toggleMobileMenu(true)" class="flex items-center gap-2 border-b border-slate-100 pb-3">
                 <span data-i18n="nav_rwa">RWA Platform</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60" aria-hidden="true"></i>
             </a>
@@ -672,7 +674,7 @@
                             <i class="fa-solid fa-credit-card text-white/60 text-[0.65rem]" aria-hidden="true"></i>
                             <span data-i18n="footer_pay_site">Pay Website</span>
                         </a>
-                        <a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" id="group-link" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
+                        <a href="https://rwa.aurellix.com/?lang=en" data-rwa-link="true" target="_blank" rel="noopener noreferrer" id="group-link" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white/80 hover:text-white text-xs transition">
                             <i class="fa-solid fa-gem text-white/60 text-[0.65rem]" aria-hidden="true"></i>
                             <span data-i18n="footer_group">RWA Website</span>
                             <i class="fa-solid fa-arrow-up-right-from-square text-[0.5rem] text-white/50" aria-hidden="true"></i>
@@ -687,7 +689,7 @@
                         <li><a href="otc.html" class="text-white/80 hover:text-white transition" data-i18n="nav_otc">Global Conversion</a></li>
                         <li><a href="index.html#acquiring" class="text-white/80 hover:text-white transition" data-i18n="nav_acquiring">Acquiring</a></li>
                         <li><a href="coverage.html" class="text-white/80 hover:text-white transition" data-i18n="nav_coverage">Coverage</a></li>
-                        <li><a href="https://www.aurellix.com/" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_rwa">RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
+                        <li><a href="https://rwa.aurellix.com/?lang=en" data-rwa-link="true" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white transition inline-flex items-center gap-1" data-i18n="nav_rwa">RWA Platform <i class="fa-solid fa-arrow-up-right-from-square text-[0.55rem] text-white/50" data-keep-icon="true" aria-hidden="true"></i></a></li>
                     </ul>
                 </div>
                 <div class="md:col-span-2">
@@ -806,7 +808,7 @@
                 wallet_hl_2: '法币清算直连',
                 wallet_hl_3: 'RWA 资产持有',
                 wallet_btn_download: '立即下载 App',
-                wallet_btn_consult: '联系专属顾问',
+                wallet_btn_consult: '咨询客服',
                 wallet_card_title: 'Aurellix App 钱包',
                 wallet_card_sub: '支付与 RWA 一体化账户',
                 wallet_card_status: '实时可用',
@@ -904,5 +906,6 @@
             AurellixV2.initAccessibilityAndMotion();
         });
     </script>
+    <script type="module" src="cw/cw.js"></script>
 </body>
 </html>

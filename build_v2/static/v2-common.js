@@ -1,8 +1,8 @@
 /* Shared i18n, navigation, drawer, and accessibility utilities for Aurellix Group */
 window.AurellixV2 = (function () {
   // Single source of truth for the Aurellix RWA Platform & App Wallet URLs
-  const RWA_SITE_URL = 'https://www.aurellix.com/';
-  const WALLET_SITE_URL = 'https://www.aurellix.com/wallet';
+  const RWA_SITE_URL = 'https://rwa.aurellix.com/';
+  const WALLET_SITE_URL = 'https://rwa.aurellix.com/wallet';
 
   const COMMON_TRANSLATIONS = {
     en: {
@@ -218,7 +218,7 @@ window.AurellixV2 = (function () {
         }
         const qs = params.toString();
         link.setAttribute('href', pathPart + (qs ? '?' + qs : '') + hashPart);
-      } catch (e) {}
+      } catch (e) { }
     });
 
     // Dynamic API Docs & centralized RWA Platform links (docs root '/' is zh, '/en/' is English)
@@ -226,7 +226,7 @@ window.AurellixV2 = (function () {
       link.setAttribute('href', currentLang === 'zh' ? 'https://docs.rail.aurellix.com/' : 'https://docs.rail.aurellix.com/en/');
     });
 
-    const rwaUrl = RWA_SITE_URL + (currentLang === 'zh' ? '?lang=zh' : '');
+    const rwaUrl = RWA_SITE_URL + (currentLang === 'zh' ? '?lang=zh' : '?lang=en');
     document.querySelectorAll('a[data-rwa-link="true"], #group-link').forEach((link) => {
       link.setAttribute('href', rwaUrl);
     });
@@ -534,7 +534,7 @@ window.AurellixV2 = (function () {
       if (typeof tab.scrollIntoView === 'function') {
         try {
           tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-        } catch (e) {}
+        } catch (e) { }
       }
       if (typeof onSelect === 'function') {
         onSelect(tab);

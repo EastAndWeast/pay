@@ -43,7 +43,7 @@
 - Sitemap (34 URLs): https://rail.aurellix.com/sitemap.xml
 
 ## Ecosystem & Developer Portals
-- RWA Platform: https://www.aurellix.com/
+- RWA Platform: https://rwa.aurellix.com/
 - API Documentation (ZH / EN): https://docs.rail.aurellix.com/ · https://docs.rail.aurellix.com/en/
 - Checkout Sandbox Demo: https://demo.rail.aurellix.com
 - Merchant Portal: https://merchant.rail.aurellix.com/

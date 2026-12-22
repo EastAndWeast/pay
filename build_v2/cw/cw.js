@@ -2,6 +2,10 @@ const TELEGRAM_URL = 'https://t.me/cs_aurellix';
 const TELEGRAM_HANDLE = '@cs_aurellix';
 
 const API_BASE = (() => {
+  const configured = typeof window !== 'undefined' && typeof window.__CW_API_BASE__ === 'string'
+    ? window.__CW_API_BASE__.trim()
+    : '';
+  if (configured) return configured.replace(/\/+$/, '');
   try {
     return new URL('./api/chatwoot', import.meta.url).href;
   } catch {

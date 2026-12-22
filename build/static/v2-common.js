@@ -1,8 +1,8 @@
 /* Shared i18n, navigation, drawer, and accessibility utilities for Aurellix Group */
 window.AurellixV2 = (function () {
   // Single source of truth for the Aurellix RWA Platform & App Wallet URLs
-  const RWA_SITE_URL = 'https://www.aurellix.com/';
-  const WALLET_SITE_URL = 'https://www.aurellix.com/wallet';
+  const RWA_SITE_URL = 'https://rwa.aurellix.com/';
+  const WALLET_SITE_URL = 'https://rwa.aurellix.com/wallet';
 
   const COMMON_TRANSLATIONS = {
     en: {
@@ -106,7 +106,7 @@ window.AurellixV2 = (function () {
       nav_coverage: '全球覆盖',
       nav_api: 'API 接口文档',
       nav_demo: '演示 Demo',
-      nav_contact: '咨询顾问',
+      nav_contact: '咨询客服',
       nav_portal: '商户管理后台',
       mobile_lang_label: '选择语言 / Language',
       footer_desc: 'Aurellix 集团官方主站 · 统筹旗下 Aurellix Pay（全球收付及聚合收单）、全球承兑（26 国法币⇄稳定币清结算）与 RWA 实物资产代币化平台三大板块。',
@@ -226,7 +226,7 @@ window.AurellixV2 = (function () {
       link.setAttribute('href', currentLang === 'zh' ? 'https://docs.rail.aurellix.com/' : 'https://docs.rail.aurellix.com/en/');
     });
 
-    const rwaUrl = RWA_SITE_URL + (currentLang === 'zh' ? '?lang=zh' : '');
+    const rwaUrl = RWA_SITE_URL + (currentLang === 'zh' ? '?lang=zh' : '?lang=en');
     document.querySelectorAll('a[data-rwa-link="true"], #group-link').forEach((link) => {
       link.setAttribute('href', rwaUrl);
     });

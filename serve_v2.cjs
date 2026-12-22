@@ -1,11 +1,11 @@
 const http = require('http');
+const https = require('https');
 const fs = require('fs');
 const path = require('path');
 
 const PORT = Number(process.env.PORT || 18088);
 const ROOT = path.join(__dirname, 'build_v2');
-const UPSTREAM_HOST = '127.0.0.1';
-const UPSTREAM_PORT = 18080;
+const CW_UPSTREAM_URL = (process.env.CW_UPSTREAM_URL || 'https://www.aurellix.com/cw/api/chatwoot').replace(/\/+$/, '');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -24,24 +24,33 @@ const MIME = {
 };
 
 function proxyChatwoot(req, res) {
+  const incomingUrl = new URL(req.url || '/cw/api/chatwoot', 'http://127.0.0.1');
+  const upstreamUrl = new URL(CW_UPSTREAM_URL + incomingUrl.search);
+  const client = upstreamUrl.protocol === 'https:' ? https : http;
+  const forwardHeaders = {};
+  for (const name of ['content-type', 'accept', 'accept-language', 'user-agent']) {
+    if (req.headers[name]) forwardHeaders[name] = req.headers[name];
+  }
+  forwardHeaders.host = upstreamUrl.host;
+
   const options = {
-    hostname: UPSTREAM_HOST,
-    port: UPSTREAM_PORT,
-    path: req.url,
+    protocol: upstreamUrl.protocol,
+    hostname: upstreamUrl.hostname,
+    port: upstreamUrl.port || (upstreamUrl.protocol === 'https:' ? 443 : 80),
+    path: upstreamUrl.pathname + upstreamUrl.search,
     method: req.method,
-    headers: {
-      ...req.headers,
-      host: `${UPSTREAM_HOST}:${UPSTREAM_PORT}`,
-    },
+    headers: forwardHeaders,
   };
 
-  const proxyReq = http.request(options, (proxyRes) => {
-    res.writeHead(proxyRes.statusCode || 502, proxyRes.headers);
+  const proxyReq = client.request(options, (proxyRes) => {
+    const outHeaders = { 'cache-control': 'no-store' };
+    if (proxyRes.headers['content-type']) outHeaders['content-type'] = proxyRes.headers['content-type'];
+    res.writeHead(proxyRes.statusCode || 502, outHeaders);
     proxyRes.pipe(res, { end: true });
   });
 
   proxyReq.on('error', (err) => {
-    res.writeHead(502, { 'Content-Type': 'application/json; charset=utf-8' });
+    res.writeHead(502, { 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-store' });
     res.end(JSON.stringify({ error: 'upstream_unreachable', detail: err.message }));
   });
 

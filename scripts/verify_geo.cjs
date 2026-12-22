@@ -121,11 +121,13 @@ function httpGetStatus(url) {
 async function run() {
   const preHashes = {};
 
+  check(fs.existsSync(path.join(WEBSITE_ROOT, 'functions', 'cw', 'api', 'chatwoot.js')), 'missing functions/cw/api/chatwoot.js');
+
   for (const target of TARGETS) {
     const root = path.join(WEBSITE_ROOT, target);
-    const expectCw = target === 'build_v2';
+    const expectCw = true;
 
-    for (const rel of ['llms.txt', 'robots.txt', 'sitemap.xml', 'data/coverage.json', 'data/coverage.csv']) {
+    for (const rel of ['llms.txt', 'robots.txt', 'sitemap.xml', 'data/coverage.json', 'data/coverage.csv', 'cw/cw.js', 'cw/cw.css']) {
       check(fs.existsSync(path.join(root, rel)), `[${target}] missing ${rel}`);
     }
 
@@ -195,6 +197,12 @@ async function run() {
       check(zhHtml.includes('cw/cw.js') === expectCw, `[${target}/zh/${relPage}] cw/ presence === ${expectCw}`);
 
       for (const [label, html] of [[relPage, enHtml], [`zh/${relPage}`, zhHtml]]) {
+        check(!/docs\.rail\.aurellix\.com\/zh\//i.test(html), `[${target}/${label}] must not link to 404 docs /zh/`);
+        const rwaTags = html.match(/<a\b[^>]*\b(?:data-rwa-link="true"|id="group-link")[^>]*>/gi) || [];
+        for (const tag of rwaTags) {
+          check(/href="https:\/\/rwa\.aurellix\.com\/\?lang=(?:en|zh)"/i.test(tag), `[${target}/${label}] RWA link uses rwa.aurellix.com: ${tag}`);
+          check(!/www\.aurellix\.com/i.test(tag), `[${target}/${label}] RWA link must not use old www.aurellix.com: ${tag}`);
+        }
         const blocks = extractJsonLdBlocks(html);
         check(blocks.length === 1, `[${target}/${label}] exactly 1 JSON-LD block`);
         if (blocks[0]) {
@@ -255,7 +263,7 @@ async function run() {
         ...ALL_REL_PAGES.map((p) => (p === 'index.html' ? '/' : `/${p}`)),
         ...ALL_REL_PAGES.map((p) => (p === 'index.html' ? '/zh/' : `/zh/${p}`)),
         '/llms.txt', '/robots.txt', '/sitemap.xml', '/data/coverage.json', '/data/coverage.csv',
-        '/static/v2.css', '/static/v2-common.js', '/static/world_map.svg',
+        '/static/v2.css', '/static/v2-common.js', '/static/world_map.svg', '/cw/cw.js', '/cw/cw.css',
       ];
       for (const u of urls) {
         const status = await httpGetStatus(`http://127.0.0.1:${port}${u}`);
