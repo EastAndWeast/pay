@@ -32,6 +32,7 @@ const BASE_DOMAIN = 'https://rail.aurellix.com';
 const RWA_URL = 'https://rwa.aurellix.com/';
 const UPDATED_DATE = '2026-12-22';
 const SHARE_VERSION = '20261221';
+const ASSET_VERSION = '20261222';
 const WEBSITE_ROOT = path.resolve(__dirname, '..');
 
 const CORE_PAGES = [
@@ -593,6 +594,13 @@ function injectJsonLd(html, jsonLdObj) {
   throw new Error('Could not find insertion point for JSON-LD');
 }
 
+function stampAssetVersions(html) {
+  return html.replace(
+    /(\b(?:href|src)=")((?:\.\.\/|\.\/)*(?:static\/(?:v2\.css|v2-common\.js)|cw\/(?:cw\.css|cw\.js)))(?:\?v=[^"]*)?(")/g,
+    `$1$2?v=${ASSET_VERSION}$3`
+  );
+}
+
 function rewriteExternalLinksForLang(html, lang) {
   const docsUrl = lang === 'zh' ? 'https://docs.rail.aurellix.com/' : 'https://docs.rail.aurellix.com/en/';
   const rwaUrl = lang === 'zh' ? `${RWA_URL}?lang=zh` : `${RWA_URL}?lang=en`;
@@ -673,8 +681,8 @@ function renderShellPage({ file, lang, meta, jsonLd, assetPrefix, pagePrefix, in
   const a = (rel) => `${assetPrefix}${rel}`;
   const t = (k) => escapeHtml(commonDict[k] || k);
 
-  const cwCss = includeCw ? `\n    <link rel="stylesheet" href="${a('cw/cw.css')}">` : '';
-  const cwJs = includeCw ? `\n    <script type="module" src="${a('cw/cw.js')}"></script>` : '';
+  const cwCss = includeCw ? `\n    <link rel="stylesheet" href="${a('cw/cw.css')}?v=${ASSET_VERSION}">` : '';
+  const cwJs = includeCw ? `\n    <script type="module" src="${a('cw/cw.js')}?v=${ASSET_VERSION}"></script>` : '';
 
   return `<!DOCTYPE html>
 <html lang="${isZh ? 'zh-CN' : 'en'}">
@@ -724,7 +732,7 @@ ${JSON.stringify(jsonLd, null, 2).split('\n').map((l) => '    ' + l).join('\n')}
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="${a('static/v2.css')}">${cwCss}
+    <link rel="stylesheet" href="${a('static/v2.css')}?v=${ASSET_VERSION}">${cwCss}
 </head>
 <body class="bg-slate-50">
     <!-- Grouped Dropdown Navbar -->
@@ -984,7 +992,7 @@ ${bodyHtml}
         </div>
     </footer>
 
-    <script src="${a('static/v2-common.js')}"></script>
+    <script src="${a('static/v2-common.js')}?v=${ASSET_VERSION}"></script>
     <script>
         function changeLang(lang) {
             AurellixV2.applyLang(lang, {}, {});
@@ -1793,6 +1801,7 @@ function buildTargetDir(dirName) {
         html = replacePrerenderRegion(html, 'cov-content-latam', renderAcquiringRegion(sources.countriesData, 'latam', lang));
         html = replacePrerenderRegion(html, 'cov-content-others', renderAcquiringRegion(sources.countriesData, 'others', lang));
       }
+      html = stampAssetVersions(html);
       html = injectJsonLd(html, buildCoreJsonLd(p, lang, meta, trans, summary));
       if (lang === 'zh') html = convertHtmlToZhMirror(html, p, meta.zh);
       return html;

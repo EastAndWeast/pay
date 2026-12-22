@@ -53,6 +53,16 @@
 - `/zh/partners.html`：**通过**（`cw.css`、`cw.js`、`presence` `200 / {"online":true}` 均正常，「咨询客服」展开正常，RWA 与 API 文档链接对齐正确）。
 - 录屏与截图已归档于会话 Artifacts 目录（`recording.mp4`）。
 
+## 线上缓存问题修复（`?v=20261222`）
+- 现象：用户访问 `https://pay.tianao1128.xyz/` 时右上角仍显示旧「咨询顾问」、下拉菜单显示英文「Partner Program」，同时首屏次按钮已是新版「咨询客服」且右上角已切换为气泡图标。
+- 根因：静态资源 `static/v2-common.js` 等未带查询版本号，老访客浏览器/CDN 命中旧版缓存，导致共享词典缺失 `nav_partner_program` 且将 `nav_contact` 覆写回「咨询顾问」。
+- 修复：
+  - 在 `scripts/build_geo.cjs` 新增 `ASSET_VERSION = '20261222'` 与 `stampAssetVersions(html)`，并在 `renderShellPage()` 及核心页面生成阶段统一为 `static/v2.css`、`static/v2-common.js`、`cw/cw.css`、`cw/cw.js` 添加 `?v=20261222`（同步更新 `build/cw/index.html`、`build_v2/cw/index.html`）。
+  - 扩展 `scripts/verify_geo.cjs` 校验全部 68 个 HTML 页面的版本号与相对路径前缀。
+- 校验结果：
+  - `node "AurellixPay_new_website\scripts\build_geo.cjs"` + `verify_geo.cjs`：**`PASSED: 3676, FAILED: 0`**（含二次构建幂等性校验）。
+  - Node 断言 `new URL('./api/chatwoot', 'https://pay.tianao1128.xyz/cw/cw.js?v=20261222').href` → **`https://pay.tianao1128.xyz/cw/api/chatwoot`**。
+
 ## 备注
 - 已按用户指令准备提交并推送至 `origin/dev`，触发 Cloudflare Pages 部署后可在 `https://pay.tianao1128.xyz/zh/` 与 `https://pay.tianao1128.xyz/cw/api/chatwoot?action=presence` 验收。
 - **部署注意**：Cloudflare Pages 需保留项目根目录 `functions/` 目录识别（默认开启）；上线后如上游 `www.aurellix.com` 对 Cloudflare 边缘转发有 WAF 限制，可查看 `/cw/api/chatwoot?action=presence` 返回码排查。

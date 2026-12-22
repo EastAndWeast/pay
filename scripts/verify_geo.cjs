@@ -26,6 +26,7 @@ const ALL_REL_PAGES = [
   ...GUIDE_PAGES.map((g) => `guides/${g.slug}.html`),
 ];
 const BASE_DOMAIN = 'https://rail.aurellix.com';
+const ASSET_VERSION = '20261222';
 
 let passed = 0;
 let failed = 0;
@@ -182,8 +183,14 @@ async function run() {
       check(/<html\s+lang="zh-CN"/i.test(zhHtml), `[${target}/zh/${relPage}] lang="zh-CN"`);
       check(enHtml.includes(`rel="canonical" href="${enCanon}"`), `[${target}/${relPage}] canonical EN`);
       check(zhHtml.includes(`rel="canonical" href="${zhCanon}"`), `[${target}/zh/${relPage}] canonical ZH`);
-      check(enHtml.includes(`href="${enPrefix}static/v2.css"`), `[${target}/${relPage}] asset prefix EN (${enPrefix}static/v2.css)`);
-      check(zhHtml.includes(`href="${zhPrefix}static/v2.css"`), `[${target}/zh/${relPage}] asset prefix ZH (${zhPrefix}static/v2.css)`);
+      check(enHtml.includes(`href="${enPrefix}static/v2.css?v=${ASSET_VERSION}"`), `[${target}/${relPage}] asset prefix EN (${enPrefix}static/v2.css?v=${ASSET_VERSION})`);
+      check(zhHtml.includes(`href="${zhPrefix}static/v2.css?v=${ASSET_VERSION}"`), `[${target}/zh/${relPage}] asset prefix ZH (${zhPrefix}static/v2.css?v=${ASSET_VERSION})`);
+      check(enHtml.includes(`src="${enPrefix}static/v2-common.js?v=${ASSET_VERSION}"`), `[${target}/${relPage}] v2-common.js versioned EN`);
+      check(zhHtml.includes(`src="${zhPrefix}static/v2-common.js?v=${ASSET_VERSION}"`), `[${target}/zh/${relPage}] v2-common.js versioned ZH`);
+      check(enHtml.includes(`href="${enPrefix}cw/cw.css?v=${ASSET_VERSION}"`), `[${target}/${relPage}] cw.css versioned EN`);
+      check(zhHtml.includes(`href="${zhPrefix}cw/cw.css?v=${ASSET_VERSION}"`), `[${target}/zh/${relPage}] cw.css versioned ZH`);
+      check(enHtml.includes(`src="${enPrefix}cw/cw.js?v=${ASSET_VERSION}"`) === expectCw, `[${target}/${relPage}] cw.js versioned EN === ${expectCw}`);
+      check(zhHtml.includes(`src="${zhPrefix}cw/cw.js?v=${ASSET_VERSION}"`) === expectCw, `[${target}/zh/${relPage}] cw.js versioned ZH === ${expectCw}`);
       check(zhHtml.includes(`${BASE_DOMAIN}/static/share_zh.png`), `[${target}/zh/${relPage}] share_zh.png`);
 
       // Check Chinese keywords & og:image:alt contain CJK characters
@@ -191,10 +198,6 @@ async function run() {
       check(kwMatch && /[\u4e00-\u9fff]/.test(kwMatch[1]), `[${target}/zh/${relPage}] localized Chinese meta keywords`);
       const altMatch = zhHtml.match(/<meta\s+property="og:image:alt"\s+content="([^"]*)"/i);
       check(altMatch && /[\u4e00-\u9fff]/.test(altMatch[1]), `[${target}/zh/${relPage}] localized Chinese og:image:alt`);
-
-      // cw/ presence matches directory type
-      check(enHtml.includes('cw/cw.js') === expectCw, `[${target}/${relPage}] cw/ presence === ${expectCw}`);
-      check(zhHtml.includes('cw/cw.js') === expectCw, `[${target}/zh/${relPage}] cw/ presence === ${expectCw}`);
 
       for (const [label, html] of [[relPage, enHtml], [`zh/${relPage}`, zhHtml]]) {
         check(!/docs\.rail\.aurellix\.com\/zh\//i.test(html), `[${target}/${label}] must not link to 404 docs /zh/`);
