@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /cw/
-
-Sitemap: https://rail.aurellix.com/sitemap.xml
-# LLMs.txt: https://rail.aurellix.com/llms.txt

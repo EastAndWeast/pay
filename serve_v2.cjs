@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = Number(process.env.PORT || 18088);
-const ROOT = path.join(__dirname, 'build_v2');
+const ROOT = path.join(__dirname, 'build');
 const CW_UPSTREAM_URL = (process.env.CW_UPSTREAM_URL || 'https://www.aurellix.com/cw/api/chatwoot').replace(/\/+$/, '');
 
 const MIME = {
@@ -89,5 +89,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, '127.0.0.1', () => {
-  console.log(`Aurellix Pay v2 test server listening on http://127.0.0.1:${PORT}/index.html`);
+  console.log(`Aurellix Pay test server listening on http://127.0.0.1:${PORT}/index.html (serving build/)`);
 });

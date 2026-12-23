@@ -5,13 +5,14 @@
  * Aurellix Pay P0 + P1 GEO Static Pre-renderer & Dataset Generator
  * Zero external dependencies. Safe to re-run (100% idempotent).
  *
- * Generates per target directory (build_v2 & build):
+ * Generates for the unified publish directory (build):
  *   - 7 core EN pages + 7 core /zh/ mirrors (all tables/cards statically prerendered)
  *   - compliance.html + zh/compliance.html (Polish EU VASP / RDWW-1395 & KRS public verification)
+ *   - partners.html   + zh/partners.html   (Partner Program: referral, API/co-brand & tiered white-label)
  *   - glossary.html   + zh/glossary.html   (16 B2B terms + DefinedTermSet Schema)
  *   - guides/index.html + 6 guides/*.html (+ zh/guides/ mirrors + Article/FAQPage Schema)
- *   - Total: 16 EN + 16 ZH = 32 static HTML pages per directory
- *   - llms.txt, robots.txt, sitemap.xml (32 URLs), data/coverage.{json,csv}
+ *   - Total: 17 EN + 17 ZH = 34 static HTML pages
+ *   - llms.txt, robots.txt, sitemap.xml (34 URLs), data/coverage.{json,csv}
  */
 
 const fs = require('fs');
@@ -30,9 +31,9 @@ const {
 
 const BASE_DOMAIN = 'https://rail.aurellix.com';
 const RWA_URL = 'https://rwa.aurellix.com/';
-const UPDATED_DATE = '2026-12-22';
+const UPDATED_DATE = '2026-12-23';
 const SHARE_VERSION = '20261221';
-const ASSET_VERSION = '20261222';
+const ASSET_VERSION = '20261223';
 const WEBSITE_ROOT = path.resolve(__dirname, '..');
 
 const CORE_PAGES = [
@@ -998,8 +999,7 @@ ${bodyHtml}
             AurellixV2.applyLang(lang, {}, {});
         }
         window.addEventListener('DOMContentLoaded', () => {
-            changeLang('${lang}');
-            AurellixV2.initAccessibilityAndMotion();
+            AurellixV2.initStaticPage('${lang}');
         });
     </script>${cwJs}
 </body>
@@ -2035,7 +2035,7 @@ function buildTargetDir(dirName) {
 }
 
 const args = process.argv.slice(2);
-const targets = args.length > 0 ? args : ['build_v2', 'build'];
+const targets = args.length > 0 ? args : ['build'];
 for (const target of targets) {
   buildTargetDir(target);
 }

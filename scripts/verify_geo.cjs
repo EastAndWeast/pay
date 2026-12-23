@@ -2,8 +2,8 @@
 'use strict';
 
 /**
- * Comprehensive Automated GEO Verification Suite for AurellixPay_new_website (build_v2 & build)
- * Verifies all 32 EN+ZH HTML pages per directory (64 total), datasets, Schema.org graphs,
+ * Comprehensive Automated GEO Verification Suite for AurellixPay_new_website (unified build/)
+ * Verifies all 34 EN+ZH HTML pages, datasets, Schema.org graphs, language routing,
  * relative asset paths at all depths, compliance & privacy redlines, idempotency, and HTTP 200s.
  */
 
@@ -15,18 +15,18 @@ const { execFileSync } = require('child_process');
 const { GUIDE_PAGES } = require('./geo_pages_data.cjs');
 
 const WEBSITE_ROOT = path.resolve(__dirname, '..');
-const TARGETS = ['build_v2', 'build'];
+const TARGETS = ['build'];
 const CORE_PAGES = ['index.html', 'fx.html', 'otc.html', 'coverage.html', 'wallet.html', 'privacy.html', 'terms.html'];
-const ALL_REL_PAGES = [
-  ...CORE_PAGES,
+const SHELL_PAGES = [
   'compliance.html',
   'partners.html',
   'glossary.html',
   'guides/index.html',
   ...GUIDE_PAGES.map((g) => `guides/${g.slug}.html`),
 ];
+const ALL_REL_PAGES = [...CORE_PAGES, ...SHELL_PAGES];
 const BASE_DOMAIN = 'https://rail.aurellix.com';
-const ASSET_VERSION = '20261222';
+const ASSET_VERSION = '20261223';
 
 let passed = 0;
 let failed = 0;
@@ -122,7 +122,12 @@ function httpGetStatus(url) {
 async function run() {
   const preHashes = {};
 
+  check(!fs.existsSync(path.join(WEBSITE_ROOT, 'build_v2')), 'redundant build_v2 directory must be removed');
   check(fs.existsSync(path.join(WEBSITE_ROOT, 'functions', 'cw', 'api', 'chatwoot.js')), 'missing functions/cw/api/chatwoot.js');
+  const commonJsText = fs.readFileSync(path.join(WEBSITE_ROOT, 'build', 'static', 'v2-common.js'), 'utf8');
+  check(commonJsText.includes('function initStaticPage(') && commonJsText.includes('initStaticPage,'), 'v2-common.js must define and export initStaticPage');
+  const cwIndexText = fs.readFileSync(path.join(WEBSITE_ROOT, 'build', 'cw', 'index.html'), 'utf8');
+  check(cwIndexText.includes(`v2.css?v=${ASSET_VERSION}`) && cwIndexText.includes(`cw.css?v=${ASSET_VERSION}`) && cwIndexText.includes(`cw.js?v=${ASSET_VERSION}`), `build/cw/index.html must carry ?v=${ASSET_VERSION}`);
 
   for (const target of TARGETS) {
     const root = path.join(WEBSITE_ROOT, target);
@@ -198,6 +203,11 @@ async function run() {
       check(kwMatch && /[\u4e00-\u9fff]/.test(kwMatch[1]), `[${target}/zh/${relPage}] localized Chinese meta keywords`);
       const altMatch = zhHtml.match(/<meta\s+property="og:image:alt"\s+content="([^"]*)"/i);
       check(altMatch && /[\u4e00-\u9fff]/.test(altMatch[1]), `[${target}/zh/${relPage}] localized Chinese og:image:alt`);
+
+      if (SHELL_PAGES.includes(relPage)) {
+        check(enHtml.includes("AurellixV2.initStaticPage('en')"), `[${target}/${relPage}] uses AurellixV2.initStaticPage('en')`);
+        check(zhHtml.includes("AurellixV2.initStaticPage('zh')"), `[${target}/zh/${relPage}] uses AurellixV2.initStaticPage('zh')`);
+      }
 
       for (const [label, html] of [[relPage, enHtml], [`zh/${relPage}`, zhHtml]]) {
         check(!/docs\.rail\.aurellix\.com\/zh\//i.test(html), `[${target}/${label}] must not link to 404 docs /zh/`);
@@ -283,9 +293,10 @@ async function run() {
     check(sha256(filePath) === expectedHash, `[idempotency] hash changed: ${filePath}`);
   }
 
-  // Verify serve_v2.cjs declares CSV MIME type
+  // Verify serve_v2.cjs declares CSV MIME type and serves unified build/
   const serveSrc = fs.readFileSync(path.join(WEBSITE_ROOT, 'serve_v2.cjs'), 'utf8');
   check(serveSrc.includes("'.csv': 'text/csv; charset=utf-8'"), 'serve_v2.cjs has text/csv MIME type');
+  check(serveSrc.includes("path.join(__dirname, 'build')"), 'serve_v2.cjs serves unified build/ directory');
 
   console.log(`\n[verify_geo] PASSED: ${passed}, FAILED: ${failed}`);
   if (failed > 0) process.exit(1);

@@ -198,9 +198,11 @@ window.AurellixV2 = (function () {
       }
     });
 
-    // Preserve ?lang= only on file:// fallback or when path locale differs from active language
-    // Keep original relative path segments (e.g., ../ and guides/) intact!
-    const pathMatchesLang = (location.protocol === 'http:' || location.protocol === 'https:') && ((currentLang === 'zh') === isZhPath());
+    // On http/https, rewrite relative .html links directly into the matching locale path when needed
+    // (e.g. viewing root '/' in Chinese links straight to '/zh/compliance.html' with zero bounce).
+    // Keep original relative path segments intact when path locale already matches, or on file:// fallback.
+    const isHttp = location.protocol === 'http:' || location.protocol === 'https:';
+    const pathMatchesLang = isHttp && ((currentLang === 'zh') === isZhPath());
     document.querySelectorAll('a[href*=".html"]').forEach((link) => {
       try {
         const rawHref = link.getAttribute('href');
@@ -213,11 +215,27 @@ window.AurellixV2 = (function () {
         const params = new URLSearchParams(qIdx >= 0 ? noHash.slice(qIdx + 1) : '');
         if (pathMatchesLang) {
           params.delete('lang');
+          const qs = params.toString();
+          link.setAttribute('href', pathPart + (qs ? '?' + qs : '') + hashPart);
+        } else if (isHttp) {
+          const resolvedPath = new URL(pathPart, location.href).pathname;
+          let targetPath;
+          if (currentLang === 'zh') {
+            targetPath = /(^|\/)zh(\/|$)/i.test(resolvedPath)
+              ? resolvedPath
+              : ('/zh' + (resolvedPath.startsWith('/') ? resolvedPath : '/' + resolvedPath));
+          } else {
+            targetPath = resolvedPath.replace(/^\/zh(\/|$)/i, '/');
+          }
+          targetPath = targetPath.replace(/\/{2,}/g, '/');
+          params.delete('lang');
+          const qs = params.toString();
+          link.setAttribute('href', targetPath + (qs ? '?' + qs : '') + hashPart);
         } else {
           params.set('lang', currentLang);
+          const qs = params.toString();
+          link.setAttribute('href', pathPart + (qs ? '?' + qs : '') + hashPart);
         }
-        const qs = params.toString();
-        link.setAttribute('href', pathPart + (qs ? '?' + qs : '') + hashPart);
       } catch (e) {}
     });
 
@@ -557,9 +575,38 @@ window.AurellixV2 = (function () {
     });
   }
 
+  function initStaticPage(pageLang) {
+    const staticLang = pageLang === 'zh' ? 'zh' : 'en';
+    const isHttp = location.protocol === 'http:' || location.protocol === 'https:';
+    if (isHttp) {
+      const params = new URLSearchParams(location.search);
+      const paramLang = params.get('lang');
+      const storedLang = localStorage.getItem('pref-lang');
+      const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+      let desiredLang = staticLang;
+      if (paramLang === 'zh' || paramLang === 'en') {
+        desiredLang = paramLang;
+      } else if (staticLang === 'en') {
+        if (storedLang === 'zh' || storedLang === 'en') {
+          desiredLang = storedLang;
+        } else if (browserLang.startsWith('zh')) {
+          desiredLang = 'zh';
+        }
+      }
+      if (desiredLang !== staticLang) {
+        localStorage.setItem('pref-lang', desiredLang);
+        location.replace(buildLangRedirectUrl(desiredLang));
+        return;
+      }
+    }
+    applyLang(staticLang, {}, {});
+    initAccessibilityAndMotion();
+  }
+
   return {
     getInitialLang,
     applyLang,
+    initStaticPage,
     toggleMobileMenu,
     initAccessibilityAndMotion,
     initTablist,
