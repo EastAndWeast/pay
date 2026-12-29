@@ -951,6 +951,16 @@ function initWidget() {
       setPanel(true);
     });
   }
+  // 支持从邮件等外部入口通过 ?support=open 直达官网并自动展开在线客服面板
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('support') === 'open') {
+      launcher.hidden = false;
+      setPanel(true);
+    }
+  } catch {
+    // ignore malformed URLs
+  }
 }
 
 if (document.readyState === 'loading') {
