@@ -26,7 +26,7 @@ const SHELL_PAGES = [
 ];
 const ALL_REL_PAGES = [...CORE_PAGES, ...SHELL_PAGES];
 const BASE_DOMAIN = 'https://rail.aurellix.com';
-const ASSET_VERSION = '20261223';
+const ASSET_VERSION = '20261230';
 
 let passed = 0;
 let failed = 0;
@@ -128,6 +128,10 @@ async function run() {
   check(commonJsText.includes('function initStaticPage(') && commonJsText.includes('initStaticPage,'), 'v2-common.js must define and export initStaticPage');
   const cwIndexText = fs.readFileSync(path.join(WEBSITE_ROOT, 'build', 'cw', 'index.html'), 'utf8');
   check(cwIndexText.includes(`v2.css?v=${ASSET_VERSION}`) && cwIndexText.includes(`cw.css?v=${ASSET_VERSION}`) && cwIndexText.includes(`cw.js?v=${ASSET_VERSION}`), `build/cw/index.html must carry ?v=${ASSET_VERSION}`);
+  const cwJsText = fs.readFileSync(path.join(WEBSITE_ROOT, 'build', 'cw', 'cw.js'), 'utf8');
+  for (const token of ['cw-visitor-source', '朋友介绍', '小红书', '抖音', '微信视频号/公众号', '记不清/不确定']) {
+    check(cwJsText.includes(token), `build/cw/cw.js must include "${token}"`);
+  }
 
   for (const target of TARGETS) {
     const root = path.join(WEBSITE_ROOT, target);

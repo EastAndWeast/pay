@@ -47,6 +47,18 @@ const dictionaries = {
     endChat: '结束会话',
     nameRequired: '请填写称呼。',
     emailInvalid: '请填写正确的邮箱地址。',
+    sourceLabel: '了解渠道',
+    sourcePlaceholder: '请选择',
+    sourceRequired: '请选择您的了解渠道。',
+    sourceOptions: [
+      { value: 'friend', label: '朋友介绍', canonical: '朋友介绍' },
+      { value: 'xiaohongshu', label: '小红书', canonical: '小红书' },
+      { value: 'douyin', label: '抖音', canonical: '抖音' },
+      { value: 'wechat', label: '微信视频号/公众号', canonical: '微信视频号/公众号' },
+      { value: 'other_online', label: '其他线上渠道（X/TG/YouTube 等）', canonical: '其他线上渠道（X/TG/YouTube 等）' },
+      { value: 'offline', label: '线下渠道（活动、展会、宣传物料等）', canonical: '线下渠道（活动、展会、宣传物料等）' },
+      { value: 'unsure', label: '记不清/不确定', canonical: '记不清/不确定' },
+    ],
     suggestTag: '固定答复',
     tgTitle: '使用 Telegram 联系',
     tgSub: '在 Telegram 中联系专属客服 ' + TELEGRAM_HANDLE,
@@ -105,6 +117,18 @@ const dictionaries = {
     endChat: 'End chat',
     nameRequired: 'Please enter your name.',
     emailInvalid: 'Please enter a valid email address.',
+    sourceLabel: 'How did you hear about us?',
+    sourcePlaceholder: 'Please select',
+    sourceRequired: 'Please select how you heard about us.',
+    sourceOptions: [
+      { value: 'friend', label: 'Friend / Referral', canonical: '朋友介绍' },
+      { value: 'xiaohongshu', label: 'Xiaohongshu (RedNote)', canonical: '小红书' },
+      { value: 'douyin', label: 'Douyin / TikTok', canonical: '抖音' },
+      { value: 'wechat', label: 'WeChat Channels / Official Account', canonical: '微信视频号/公众号' },
+      { value: 'other_online', label: 'Other online channels (X/TG/YouTube, etc.)', canonical: '其他线上渠道（X/TG/YouTube 等）' },
+      { value: 'offline', label: 'Offline channels (Events, Exhibitions, Brochures, etc.)', canonical: '线下渠道（活动、展会、宣传物料等）' },
+      { value: 'unsure', label: "Not sure / Can't remember", canonical: '记不清/不确定' },
+    ],
     suggestTag: 'Fixed answer',
     tgTitle: 'Chat via Telegram',
     tgSub: 'Continue in Telegram ' + TELEGRAM_HANDLE,
@@ -222,6 +246,10 @@ function createWidgetDOM() {
           <label><span data-cw-text="emailOptional">联系邮箱（选填）</span>
             <input id="cw-visitor-email" name="email" type="email" maxlength="120" autocomplete="email" placeholder="name@example.com">
           </label>
+          <label><span class="cw-label-row"><span data-cw-text="sourceLabel">了解渠道</span><span class="cw-required" aria-hidden="true">*</span></span>
+            <select id="cw-visitor-source" name="source" required aria-describedby="cw-source-error"></select>
+            <span id="cw-source-error" class="cw-field-error" role="alert" hidden></span>
+          </label>
           <p class="cw-notice" data-cw-text="privacy">请勿在这里填写密码、验证码或银行账户资料。</p>
           <button class="cw-primary wide" type="submit" id="cw-identity-submit">开始聊天</button>
         </form>
@@ -320,6 +348,8 @@ function initWidget() {
   const identitySubmit = root.querySelector('#cw-identity-submit');
   const nameInput = root.querySelector('#cw-visitor-name');
   const emailInput = root.querySelector('#cw-visitor-email');
+  const sourceSelect = root.querySelector('#cw-visitor-source');
+  const sourceError = root.querySelector('#cw-source-error');
   const chatView = root.querySelector('#cw-chat-view');
   const messagesEl = root.querySelector('#cw-messages');
   const chatInput = root.querySelector('#cw-chat-input');
@@ -442,6 +472,18 @@ function initWidget() {
     const previous = leaveType.value;
     leaveType.replaceChildren(...copy.typeOptions.map((label) => new Option(label, label)));
     if (copy.typeOptions.includes(previous)) leaveType.value = previous;
+    const prevSource = sourceSelect.value;
+    const placeholderOpt = new Option(copy.sourcePlaceholder, '');
+    sourceSelect.replaceChildren(placeholderOpt, ...copy.sourceOptions.map((opt) => new Option(opt.label, opt.value)));
+    if (copy.sourceOptions.some((opt) => opt.value === prevSource)) {
+      sourceSelect.value = prevSource;
+    } else {
+      sourceSelect.value = '';
+    }
+    sourceSelect.classList.toggle('cw-select-empty', !sourceSelect.value);
+    if (!sourceError.hidden) {
+      sourceError.textContent = copy.sourceRequired;
+    }
     identitySubmit.textContent = copy.identitySubmit;
     leaveSubmit.textContent = copy.leaveSubmit;
     chatSend.setAttribute('aria-label', copy.sendAria);
@@ -730,11 +772,23 @@ function initWidget() {
     }
   });
 
+  sourceSelect.addEventListener('change', () => {
+    const empty = !sourceSelect.value;
+    sourceSelect.classList.toggle('cw-select-empty', empty);
+    if (!empty) {
+      sourceSelect.classList.remove('cw-invalid');
+      sourceSelect.removeAttribute('aria-invalid');
+      sourceError.hidden = true;
+      sourceError.textContent = '';
+    }
+  });
+
   identityForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     const copy = dictionaries[language];
     const name = nameInput.value.trim();
     const email = emailInput.value.trim();
+    const sourceCode = sourceSelect.value;
     if (!name) {
       nameInput.focus();
       nameInput.placeholder = copy.nameRequired;
@@ -745,13 +799,28 @@ function initWidget() {
       emailInput.placeholder = copy.emailInvalid;
       return;
     }
+    if (!sourceCode) {
+      sourceSelect.classList.add('cw-invalid');
+      sourceSelect.setAttribute('aria-invalid', 'true');
+      sourceError.textContent = copy.sourceRequired;
+      sourceError.hidden = false;
+      sourceSelect.focus();
+      return;
+    }
+    const selectedSource = copy.sourceOptions.find((opt) => opt.value === sourceCode);
+    const sourceLabel = selectedSource ? selectedSource.canonical : sourceCode;
     identitySubmit.disabled = true;
     identitySubmit.textContent = copy.submitting;
     try {
       const started = await api('start', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, meta: visitorMeta() }),
+        body: JSON.stringify({
+          name,
+          email,
+          source: sourceLabel,
+          meta: { ...visitorMeta(), source: sourceLabel, sourceCode },
+        }),
       });
       const conversation = await api('conversation', {
         method: 'POST',

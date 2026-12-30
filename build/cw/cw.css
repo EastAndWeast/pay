@@ -470,6 +470,17 @@
   color: var(--cw-muted);
 }
 
+#cw-root .cw-label-row {
+  display: inline-flex;
+  align-items: center;
+}
+
+#cw-root .cw-required {
+  color: #dc2626;
+  margin-left: 0.2rem;
+  font-weight: 700;
+}
+
 #cw-root input,
 #cw-root select,
 #cw-root textarea {
@@ -482,6 +493,31 @@
   background: #ffffff;
   color: var(--cw-ink);
   font-size: 0.86rem;
+}
+
+#cw-root select.cw-select-empty {
+  color: #94a3b8;
+}
+
+#cw-root select.cw-select-empty option {
+  color: var(--cw-ink);
+}
+
+#cw-root select.cw-invalid {
+  border-color: #dc2626;
+}
+
+#cw-root select.cw-invalid:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+#cw-root .cw-field-error {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #dc2626;
 }
 
 #cw-root input:focus,

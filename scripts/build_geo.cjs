@@ -31,9 +31,9 @@ const {
 
 const BASE_DOMAIN = 'https://rail.aurellix.com';
 const RWA_URL = 'https://rwa.aurellix.com/';
-const UPDATED_DATE = '2026-12-23';
+const UPDATED_DATE = '2026-12-30';
 const SHARE_VERSION = '20261221';
-const ASSET_VERSION = '20261223';
+const ASSET_VERSION = '20261230';
 const WEBSITE_ROOT = path.resolve(__dirname, '..');
 
 const CORE_PAGES = [
